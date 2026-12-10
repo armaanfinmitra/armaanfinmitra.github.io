@@ -194,7 +194,10 @@ gtag('config', 'G-3XEH3ZEG7V');
       await fetch(SCRIPT_URL, {method:"POST", mode:"no-cors", body});
       form.reset();
       show("Thank you! Our team will call you shortly.", true);
-    }catch(err){
+      if (typeof gtag === "function") {
+  gtag("event", "generate_lead", { source: source, service: body.get("service") });
+}
+   }catch(err){
       show("Could not send the form. Please message us on WhatsApp instead.", false);
     }finally{
       btn.disabled = false; btn.textContent = "Request a free call";
