@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Armaan FinMitra — Insurance &amp; Loans, Lakshminagar, Kolkata</title>
-<meta name="description" content="Armaan FinMitra — insurance and loan advisor in Lakshminagar, South Dumdum, Kolkata 700074. Health, motor, life, home and fire insurance; personal, business, home and gold loans. Free consultation. Call +91 94338 34757.">
-<meta property="og:title" content="Armaan FinMitra — Insurance, Loans &amp; Financial Advice">
+<title>Armaan FinMitra: Insurance &amp; Loans, Lakshminagar, Kolkata</title>
+<meta name="description" content="Armaan FinMitra: insurance and loan advisor in Lakshminagar, South Dumdum, Kolkata 700074. Health, motor, life, home and fire insurance; personal, business, home and gold loans. Free consultation. Call +91 94338 34757.">
+<meta property="og:title" content="Armaan FinMitra: Insurance, Loans &amp; Financial Advice">
 <meta property="og:description" content="Insurance, loans and free financial advice across Bharat. Call +91 94338 34757.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://armaanfinmitra.github.io/">
@@ -281,7 +281,7 @@
    "name": "Which insurance policies do you handle?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Health, motor, life, home, fire and burglary, marine and transit, travel, workmen's compensation (WC) and contractors' plant and machinery (CPM). New policies, renewals and claims — all at one desk."
+    "text": "Health, motor, life, home, fire and burglary, marine and transit, travel, workmen's compensation (WC) and contractors' plant and machinery (CPM). New policies, renewals and claims, all at one desk."
    }
   },
   {
@@ -289,7 +289,7 @@
    "name": "What documents do I need for a health insurance policy?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aadhaar, PAN, a photograph and any existing policy or medical history. For a family floater, add the same for each member. Bring them once — we keep the file and reuse it at renewal."
+    "text": "Aadhaar, PAN, a photograph and any existing policy or medical history. For a family floater, add the same for each member. Bring them once, we keep the file and reuse it at renewal."
    }
   },
   {
@@ -365,19 +365,19 @@
 <style>
 :root{--bg:#080F1F;--surface:#111E3A;--surface2:#16264A;--border:rgba(212,167,58,.16);
 --border2:rgba(255,255,255,.07);--text:#EEF1F8;--dim:#9BA8C2;--gold:#D4A73A;--gold2:#F2D68F;
---serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif}
+--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;
+--gold-10:rgba(212,167,58,.10);--gold-70:rgba(212,167,58,.70);--ink:#241A02;
+--header:rgba(8,15,31,.96);--surface-90:rgba(13,24,48,.9);--shadow-soft:rgba(0,0,0,.9)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
 body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;
--webkit-font-smoothing:antialiased;overflow-x:hidden}
+-webkit-font-smoothing:antialiased;overflow-x:clip}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-background:radial-gradient(900px 600px at 15% -5%,rgba(212,167,58,.10),transparent 60%),
-radial-gradient(800px 700px at 95% 8%,rgba(46,86,168,.16),transparent 62%),
-linear-gradient(180deg,#0A1226,#080F1F 55%)}
+background:radial-gradient(900px 600px at 15% -5%,var(--gold-10),transparent 60%),var(--bg)}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
-background:rgba(8,15,31,.82);border-bottom:1px solid var(--border2)}
+header{position:sticky;top:0;z-index:50;
+background:var(--header);border-bottom:1px solid var(--border2)}
 .nav{display:flex;align-items:center;gap:18px;height:74px}
 .brand{display:flex;align-items:center;gap:12px;flex:1;min-width:0}
 .brand img{width:44px;height:auto}
@@ -386,11 +386,16 @@ background:rgba(8,15,31,.82);border-bottom:1px solid var(--border2)}
 .nav nav a:hover{color:var(--gold2)}
 .btn{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:999px;
 font-size:14.5px;font-weight:500;border:1px solid transparent;transition:.22s;white-space:nowrap;cursor:pointer}
-.btn--gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241A02;
-box-shadow:0 8px 26px -10px rgba(212,167,58,.7)}
+.btn--gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--ink);
+box-shadow:0 8px 26px -10px var(--gold-70)}
 .btn--gold:hover{transform:translateY(-1px)}
 .btn--ghost{border-color:var(--border);color:var(--text)}
 .btn--ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.btn:active{transform:translateY(0);filter:brightness(.94)}
+.btn:disabled,.btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed;transform:none;filter:none}
+input:disabled,select:disabled,textarea:disabled{opacity:.6;cursor:not-allowed}
+h1,h2,h3{text-wrap:balance}
+
 @media(max-width:880px){.nav nav{display:none}.brand b{font-size:19px}}
 .hero{padding:76px 0 40px}
 .hero__grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
@@ -403,12 +408,12 @@ h1 em{font-style:italic;color:var(--gold2)}
 .hero__cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
 .portrait{position:relative;justify-self:center}
 .portrait img{width:min(320px,72vw);border-radius:50%;border:2px solid var(--gold);
-box-shadow:0 30px 70px -30px rgba(0,0,0,.9)}
+box-shadow:0 30px 70px -30px var(--shadow-soft)}
 .portrait::after{content:"";position:absolute;inset:-16px;border-radius:50%;border:1px solid var(--border)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:64px;
 background:var(--border2);border:1px solid var(--border2);border-radius:16px;overflow:hidden}
-.stat{background:rgba(13,24,48,.9);padding:24px 20px}
-.stat b{display:block;font-family:var(--serif);font-size:34px;color:var(--gold2);line-height:1}
+.stat{background:var(--surface-90);padding:24px 20px}
+.stat b{display:block;font-family:var(--serif);font-size:34px;color:var(--gold2);line-height:1;font-variant-numeric:tabular-nums}
 .stat span{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
 @media(max-width:880px){.hero__grid{grid-template-columns:1fr;gap:38px}
 .portrait{order:-1}.stats{grid-template-columns:repeat(2,1fr)}}
@@ -416,7 +421,7 @@ section{padding:86px 0}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;
 margin-bottom:44px;border-bottom:1px solid var(--border2);padding-bottom:22px}
 .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,44px)}
-.sec-head p{color:var(--dim);font-size:15px;max-width:44ch;font-weight:300}
+.sec-head p{color:var(--dim);font-size:15px;max-width:62ch;font-weight:300}
 .tag{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 .ins-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px}
 .ins{background:var(--surface);border:1px solid var(--border2);border-radius:16px;overflow:hidden;transition:.25s}
@@ -545,7 +550,7 @@ gtag('config', 'G-3XEH3ZEG7V');
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#top"><img src="asset-01.jpg" alt="Armaan FinMitra"><b>Armaan FinMitra</b></a>
+  <a class="brand" href="#top"><img src="assets/img-5e12deb112.jpg" alt="Armaan FinMitra"><b>Armaan FinMitra</b></a>
   <nav><a href="#insurance">Insurance</a><a href="#loans">Loans</a><a href="#advice">Advice</a>
   <a href="#videos">Videos</a><a href="#token">Token</a><a href="#apply">Apply</a>
   <a href="deals.html">Deals</a>
@@ -567,7 +572,7 @@ gtag('config', 'G-3XEH3ZEG7V');
          <a class="btn btn--ghost" href="lead-form.html?src=hero">Get a free quote</a>
       </div>
     </div>
-    <div class="portrait fade"><img src="asset-02.jpg" alt="Mr. Saikat Das, Loan and Insurance Advisor"></div>
+    <div class="portrait fade"><img src="assets/img-e9f2d696ee.jpg" alt="Mr. Saikat Das, Loan and Insurance Advisor"></div>
   </div>
   <div class="stats fade">
     <div class="stat"><b>10+</b><span>Insurance types</span></div>
@@ -577,123 +582,123 @@ gtag('config', 'G-3XEH3ZEG7V');
   </div></div>
 
   <section id="insurance"><div class="wrap">
-    <div class="sec-head"><div><div class="tag">Protection</div><h2>Insurance</h2></div>
+    <div class="sec-head"><div><h2>Insurance</h2></div>
     <p>Ten kinds of cover, one advisor. Renewals, claims and new policies &mdash; all handled for you.</p></div>
     <div class="ins-grid">
       <article class="ins">
-        <div class="ins__img"><img src="asset-03.jpg" alt="General Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-382ea86a45.jpg" alt="General Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>General Insurance</h3>
           <p class="ins__hi">जनरल इंश्योरेंस</p>
           <p class="ins__desc">One policy that covers your home, shop and belongings.</p>
           <ul class="ins__list"><li>Home and shop contents covered</li><li>Theft, fire and natural calamity</li><li>Low premium, wide cover</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, list of items / property details</p>
-          <a class="ins__vid" href="#v-ins-general">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-general">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-04.jpg" alt="Fire &amp; Burglary" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-98f8310606.jpg" alt="Fire &amp; Burglary" loading="lazy"></div>
         <div class="ins__body">
           <h3>Fire &amp; Burglary</h3>
           <p class="ins__hi">फायर एंड बर्गलरी</p>
           <p class="ins__desc">Protection against fire, theft and burglary losses.</p>
           <ul class="ins__list"><li>Fire, explosion and electrical damage</li><li>Theft and break-in losses</li><li>Stock and machinery also covered</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, shop / factory address, stock details</p>
-          <a class="ins__vid" href="#v-ins-fire">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-fire">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-05.jpg" alt="Health Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-13f8524ac2.jpg" alt="Health Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>Health Insurance</h3>
           <p class="ins__hi">हेल्थ इंश्योरेंस</p>
           <p class="ins__desc">Cashless hospitalisation for you and your family.</p>
           <ul class="ins__list"><li>Cashless treatment at network hospitals</li><li>Family floater covers everyone together</li><li>Pre and post hospitalisation included</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, medical history, photograph</p>
-          <a class="ins__vid" href="#v-ins-health">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-health">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-06.jpg" alt="Motor Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-c9797d66ef.jpg" alt="Motor Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>Motor Insurance</h3>
           <p class="ins__hi">मोटर इंश्योरेंस</p>
           <p class="ins__desc">Car, bike and commercial vehicle cover, easy renewal.</p>
           <ul class="ins__list"><li>Accident and third-party liability</li><li>No Claim Bonus carried forward</li><li>Roadside assistance add-on</li></ul>
           <p class="ins__docs"><b>Documents</b>RC, driving licence, previous policy, vehicle photos</p>
-          <a class="ins__vid" href="#v-ins-motor">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-motor">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-07.jpg" alt="Home Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-8e14922ee7.jpg" alt="Home Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>Home Insurance</h3>
           <p class="ins__hi">होम इंश्योरेंस</p>
           <p class="ins__desc">Safeguard the house you built with your savings.</p>
           <ul class="ins__list"><li>Structure and contents both covered</li><li>Fire, theft and flood damage</li><li>Repair cost reimbursed</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, property papers, contents list</p>
-          <a class="ins__vid" href="#v-ins-home">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-home">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-08.jpg" alt="Life Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-a32db762ff.jpg" alt="Life Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>Life Insurance</h3>
           <p class="ins__hi">लाइफ इंश्योरेंस</p>
           <p class="ins__desc">Term and savings plans that protect your family.</p>
           <ul class="ins__list"><li>Large cover at low premium (term plan)</li><li>Tax benefit under 80C</li><li>Savings and protection together</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, income proof, medical test if needed</p>
-          <a class="ins__vid" href="#v-ins-life">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-life">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-09.jpg" alt="Marine / Transit" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-d0d412aea2.jpg" alt="Marine / Transit" loading="lazy"></div>
         <div class="ins__body">
           <h3>Marine / Transit</h3>
           <p class="ins__hi">मरीन / ट्रांज़िट</p>
           <p class="ins__desc">Goods in transit by road, rail, sea or air.</p>
           <ul class="ins__list"><li>Road, rail, sea and air transit</li><li>Loss or damage while moving</li><li>Single trip or open policy</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, invoice and bill of lading, goods list</p>
-          <a class="ins__vid" href="#v-ins-marine">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-marine">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-10.jpg" alt="CPM Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-fc03855ccc.jpg" alt="CPM Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>CPM Insurance</h3>
           <p class="ins__hi">सीपीएम इंश्योरेंस</p>
           <p class="ins__desc">Contractors' plant and machinery cover.</p>
           <ul class="ins__list"><li>JCB, crane, mixer and plant covered</li><li>Breakdown and accidental damage</li><li>Essential for contractors</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, machine invoice, contract copy</p>
-          <a class="ins__vid" href="#v-ins-cpm">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-cpm">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-11.jpg" alt="WC Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-d9dc326a8f.jpg" alt="WC Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>WC Insurance</h3>
           <p class="ins__hi">डब्ल्यूसी इंश्योरेंस</p>
           <p class="ins__desc">Workmen's compensation as required by law.</p>
           <ul class="ins__list"><li>Compensation for injury at work</li><li>Legal liability covered</li><li>Factories, contracts and construction</li></ul>
           <p class="ins__docs"><b>Documents</b>Aadhaar, PAN, employee list, work site details</p>
-          <a class="ins__vid" href="#v-ins-wc">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-wc">Watch the 45s video</a>
         </div>
       </article>
       <article class="ins">
-        <div class="ins__img"><img src="asset-12.jpg" alt="Travel Insurance" loading="lazy"></div>
+        <div class="ins__img"><img src="assets/img-382ea86a45.jpg" alt="Travel Insurance" loading="lazy"></div>
         <div class="ins__body">
           <h3>Travel Insurance</h3>
           <p class="ins__hi">ट्रैवल इंश्योरेंस</p>
           <p class="ins__desc">Domestic and international travel protection.</p>
           <ul class="ins__list"><li>Medical emergency abroad</li><li>Trip cancellation and baggage loss</li><li>Accepted for Schengen visa</li></ul>
           <p class="ins__docs"><b>Documents</b>Passport, ticket and visa, travel dates</p>
-          <a class="ins__vid" href="#v-ins-travel">Watch the 45s video &rarr;</a>
+          <a class="ins__vid" href="#v-ins-travel">Watch the 45s video</a>
         </div>
       </article></div>
   </div></section>
 
   <section id="loans"><div class="wrap">
-    <div class="sec-head"><div><div class="tag">Funding</div><h2>Loans</h2></div>
+    <div class="sec-head"><div><h2>Loans</h2></div>
     <p>Eleven loan categories, matched to the right bank or NBFC for your profile.</p></div>
     <div class="loans">
       <article class="loan">
@@ -701,212 +706,212 @@ gtag('config', 'G-3XEH3ZEG7V');
         <h3>Personal Loan</h3>
         <p class="loan__hi">हर ज़रूरत के लिए, बिना गिरवी</p>
         <ul class="loan__list"><li>₹50 हज़ार से ₹25 लाख तक</li><li>12 से 60 महीने की EMI</li><li>सैलरीड और सेल्फ-एम्प्लॉयड</li><li>पूरा प्रोसेस ऑनलाइन</li></ul>
-        <a class="loan__link" href="#v-loan-01_personal">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-01_personal">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">02</div>
         <h3>Commercial Vehicle & Construction Equipment Loan</h3>
         <p class="loan__hi">आपके काम का साथी, कमाई का ज़रिया</p>
         <ul class="loan__list"><li>₹5 लाख से ₹1 करोड़ तक</li><li>80–90% तक फंडिंग</li><li>1 से 7 साल की अवधि</li><li>टैक्स बेनिफिट</li></ul>
-        <a class="loan__link" href="#v-loan-02_commercial_vehicle">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-02_commercial_vehicle">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">03</div>
         <h3>Business Loan</h3>
         <p class="loan__hi">आपके बिज़नेस को नई उड़ान</p>
         <ul class="loan__list"><li>₹1 लाख से ₹50 लाख तक</li><li>MSME और स्टार्टअप के लिए</li><li>12 से 60 महीने की अवधि</li><li>तेज़ अप्रूवल</li></ul>
-        <a class="loan__link" href="#v-loan-03_business">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-03_business">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">04</div>
         <h3>Loan Against Property</h3>
         <p class="loan__hi">आपकी प्रॉपर्टी, आपकी ताकत</p>
         <ul class="loan__list"><li>₹10 लाख से ₹5 करोड़ तक</li><li>15 साल तक की अवधि</li><li>रेसिडेंशियल और कमर्शियल</li><li>70% तक LTV</li></ul>
-        <a class="loan__link" href="#v-loan-04_loan_against_property">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-04_loan_against_property">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">05</div>
         <h3>Home Loan</h3>
         <p class="loan__hi">अपना घर, अपना सपना</p>
         <ul class="loan__list"><li>₹5 लाख से ₹1 करोड़+</li><li>30 साल तक की अवधि</li><li>90% तक फंडिंग</li><li>खरीद, निर्माण, रिनोवेशन</li></ul>
-        <a class="loan__link" href="#v-loan-05_home">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-05_home">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">06</div>
         <h3>Used Tractor Loan</h3>
         <p class="loan__hi">खेती हो आसान, कमाई हो दोगुनी</p>
         <ul class="loan__list"><li>₹1 लाख से ₹10 लाख तक</li><li>5 साल तक की अवधि</li><li>80% तक फंडिंग</li><li>कम डॉक्युमेंट</li></ul>
-        <a class="loan__link" href="#v-loan-06_used_tractor">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-06_used_tractor">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">07</div>
         <h3>Gold Loan</h3>
         <p class="loan__hi">सोना आपके पास, पैसा आपके हाथ</p>
         <ul class="loan__list"><li>₹10 हज़ार से ₹50 लाख तक</li><li>75% तक वैल्यू</li><li>1 साल तक की अवधि</li><li>CIBIL की ज़रूरत नहीं</li></ul>
-        <a class="loan__link" href="#v-loan-07_gold">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-07_gold">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">08</div>
         <h3>Car Loan</h3>
         <p class="loan__hi">नई कार, नया सफ़र</p>
         <ul class="loan__list"><li>₹1 लाख से ₹25 लाख तक</li><li>7 साल तक की अवधि</li><li>24 घंटे में अप्रूवल</li><li>ऑन-रोड प्राइस फाइनेंस</li></ul>
-        <a class="loan__link" href="#v-loan-08_car">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-08_car">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">09</div>
         <h3>Two Wheeler Loan</h3>
         <p class="loan__hi">आपकी रफ़्तार, आपकी आज़ादी</p>
         <ul class="loan__list"><li>₹20 हज़ार से ₹1.5 लाख तक</li><li>3 साल तक की अवधि</li><li>95% तक फंडिंग</li><li>कम डॉक्युमेंट</li></ul>
-        <a class="loan__link" href="#v-loan-09_two_wheeler">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-09_two_wheeler">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">10</div>
         <h3>Education Loan</h3>
         <p class="loan__hi">पढ़ाई में कोई रुकावट नहीं</p>
         <ul class="loan__list"><li>₹50 हज़ार से ₹50 लाख+</li><li>कोर्स अवधि + मोराटोरियम</li><li>तय सीमा तक बिना गिरवी</li><li>स्कॉलरशिप गाइडेंस</li></ul>
-        <a class="loan__link" href="#v-loan-10_education">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-10_education">Watch the 45s video</a>
       </article>
       <article class="loan">
         <div class="loan__num">11</div>
         <h3>Machinery Finance Loan</h3>
         <p class="loan__hi">नई मशीन, नया मुनाफ़ा</p>
         <ul class="loan__list"><li>₹2 लाख से ₹1 करोड़ तक</li><li>5 साल तक की अवधि</li><li>80% तक फंडिंग</li><li>MSME के लिए खास</li></ul>
-        <a class="loan__link" href="#v-loan-11_machinery">Watch the 45s video &rarr;</a>
+        <a class="loan__link" href="#v-loan-11_machinery">Watch the 45s video</a>
       </article></div>
   </div></section>
 
   <section id="advice"><div class="wrap">
-    <div class="sec-head"><div><div class="tag">Guidance</div><h2>Financial advice</h2></div>
+    <div class="sec-head"><div><h2>Financial advice</h2></div>
     <p>No charge, no pressure. Sit down, ask anything, and leave with a clear next step.</p></div>
     <div class="advice"><div class="adv"><h3>Financial Planning</h3><p>Goal-based planning for education, marriage, home and retirement.</p></div><div class="adv"><h3>Policy Renewal</h3><p>Timely reminders so a policy never lapses.</p></div><div class="adv"><h3>Claim Assistance</h3><p>We stand with you through the paperwork and follow-up.</p></div><div class="adv"><h3>Investment Guidance</h3><p>Simple, honest guidance on savings and SIPs.</p></div><div class="adv"><h3>Free Consultation</h3><p>Sit with us, ask anything. No charge, no pressure.</p></div></div>
   </div></section>
 
   <section id="videos"><div class="wrap">
-    <div class="sec-head"><div><div class="tag">Watch</div><h2>Videos</h2></div>
+    <div class="sec-head"><div><h2>Videos</h2></div>
     <p>A 90-second company profile, plus a short film for every insurance type and every loan category.</p></div>
     <h3 class="vidgroup">Company profile</h3>
     <div class="vids">
       <figure class="vid" id="v-profile">
-        <video controls preload="metadata" playsinline poster="asset-13.jpg" src="Armaan_FinMitra_Company_Profile_90s_Video.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-747a206b26.jpg" src="Armaan_FinMitra_Company_Profile_90s_Video.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
-        <figcaption>Company Profile — 90 seconds</figcaption>
+        <figcaption>Company Profile, 90 seconds</figcaption>
       </figure></div>
     <h3 class="vidgroup">Insurance</h3>
     <div class="vids">
       <figure class="vid" id="v-ins-general">
-        <video controls preload="metadata" playsinline poster="asset-14.jpg" src="Armaan_FinMitra_Insurance_01_general.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-2d3e62ff3f.jpg" src="Armaan_FinMitra_Insurance_01_general.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>General Insurance</figcaption>
       </figure>
       <figure class="vid" id="v-ins-fire">
-        <video controls preload="metadata" playsinline poster="asset-15.jpg" src="Armaan_FinMitra_Insurance_02_fire.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-417fa585f4.jpg" src="Armaan_FinMitra_Insurance_02_fire.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Fire &amp; Burglary</figcaption>
       </figure>
       <figure class="vid" id="v-ins-health">
-        <video controls preload="metadata" playsinline poster="asset-16.jpg" src="Armaan_FinMitra_Insurance_03_health.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-861275c791.jpg" src="Armaan_FinMitra_Insurance_03_health.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Health Insurance</figcaption>
       </figure>
       <figure class="vid" id="v-ins-motor">
-        <video controls preload="metadata" playsinline poster="asset-17.jpg" src="Armaan_FinMitra_Insurance_04_motor.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-b8e3348b47.jpg" src="Armaan_FinMitra_Insurance_04_motor.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Motor Insurance</figcaption>
       </figure>
       <figure class="vid" id="v-ins-home">
-        <video controls preload="metadata" playsinline poster="asset-18.jpg" src="Armaan_FinMitra_Insurance_05_home.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-98079d6124.jpg" src="Armaan_FinMitra_Insurance_05_home.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Home Insurance</figcaption>
       </figure>
       <figure class="vid" id="v-ins-life">
-        <video controls preload="metadata" playsinline poster="asset-19.jpg" src="Armaan_FinMitra_Insurance_06_life.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-93e2ebc30e.jpg" src="Armaan_FinMitra_Insurance_06_life.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Life Insurance</figcaption>
       </figure>
       <figure class="vid" id="v-ins-marine">
-        <video controls preload="metadata" playsinline poster="asset-20.jpg" src="Armaan_FinMitra_Insurance_07_marine.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-8843576d1f.jpg" src="Armaan_FinMitra_Insurance_07_marine.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Marine / Transit</figcaption>
       </figure>
       <figure class="vid" id="v-ins-cpm">
-        <video controls preload="metadata" playsinline poster="asset-21.jpg" src="Armaan_FinMitra_Insurance_08_cpm.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-dc82c1de61.jpg" src="Armaan_FinMitra_Insurance_08_cpm.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>CPM Insurance</figcaption>
       </figure>
       <figure class="vid" id="v-ins-wc">
-        <video controls preload="metadata" playsinline poster="asset-22.jpg" src="Armaan_FinMitra_Insurance_09_wc.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-41bd4b1f11.jpg" src="Armaan_FinMitra_Insurance_09_wc.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>WC Insurance</figcaption>
       </figure>
       <figure class="vid" id="v-ins-travel">
-        <video controls preload="metadata" playsinline poster="asset-23.jpg" src="Armaan_FinMitra_Insurance_10_travel.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-faf284c872.jpg" src="Armaan_FinMitra_Insurance_10_travel.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Travel Insurance</figcaption>
       </figure></div>
     <h3 class="vidgroup">Loans</h3>
     <div class="vids">
       <figure class="vid" id="v-loan-01_personal">
-        <video controls preload="metadata" playsinline poster="asset-24.jpg" src="Armaan_FinMitra_01_personal.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-c62f5f0e0e.jpg" src="Armaan_FinMitra_01_personal.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Personal Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-02_commercial_vehicle">
-        <video controls preload="metadata" playsinline poster="asset-25.jpg" src="Armaan_FinMitra_02_commercial_vehicle.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-659cac9609.jpg" src="Armaan_FinMitra_02_commercial_vehicle.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Commercial Vehicle & Construction Equipment Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-03_business">
-        <video controls preload="metadata" playsinline poster="asset-26.jpg" src="Armaan_FinMitra_03_business.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-dc3944b7dc.jpg" src="Armaan_FinMitra_03_business.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Business Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-04_loan_against_property">
-        <video controls preload="metadata" playsinline poster="asset-27.jpg" src="Armaan_FinMitra_04_loan_against_property.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-5fef677276.jpg" src="Armaan_FinMitra_04_loan_against_property.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Loan Against Property</figcaption>
       </figure>
       <figure class="vid" id="v-loan-05_home">
-        <video controls preload="metadata" playsinline poster="asset-28.jpg" src="Armaan_FinMitra_05_home.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-21b67709d5.jpg" src="Armaan_FinMitra_05_home.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Home Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-06_used_tractor">
-        <video controls preload="metadata" playsinline poster="asset-29.jpg" src="Armaan_FinMitra_06_used_tractor.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-6c71b6e5cd.jpg" src="Armaan_FinMitra_06_used_tractor.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Used Tractor Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-07_gold">
-        <video controls preload="metadata" playsinline poster="asset-30.jpg" src="Armaan_FinMitra_07_gold.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-5bcb174ae2.jpg" src="Armaan_FinMitra_07_gold.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Gold Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-08_car">
-        <video controls preload="metadata" playsinline poster="asset-31.jpg" src="Armaan_FinMitra_08_car.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-73ae656410.jpg" src="Armaan_FinMitra_08_car.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Car Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-09_two_wheeler">
-        <video controls preload="metadata" playsinline poster="asset-32.jpg" src="Armaan_FinMitra_09_two_wheeler.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-24ffc1f43d.jpg" src="Armaan_FinMitra_09_two_wheeler.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Two Wheeler Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-10_education">
-        <video controls preload="metadata" playsinline poster="asset-33.jpg" src="Armaan_FinMitra_10_education.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-72da1f9fd4.jpg" src="Armaan_FinMitra_10_education.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Education Loan</figcaption>
       </figure>
       <figure class="vid" id="v-loan-11_machinery">
-        <video controls preload="metadata" playsinline poster="asset-34.jpg" src="Armaan_FinMitra_11_machinery.mp4"
+        <video controls preload="metadata" playsinline poster="assets/img-753e2204ba.jpg" src="Armaan_FinMitra_11_machinery.mp4"
           onerror="(function(f){var i=f.id;f.remove();document.querySelectorAll('a[href=&quot;#'+i+'&quot;]').forEach(function(a){a.style.display='none';});})(this.closest('figure'))"></video>
         <figcaption>Machinery Finance Loan</figcaption>
       </figure></div>
   </div></section>
 
   <section id="token" class="token"><div class="wrap">
-    <div class="sec-head"><div><div class="tag">Community</div><h2>AFM Token</h2></div>
+    <div class="sec-head"><div><h2>AFM Token</h2></div>
     <p>The Armaan FinMitra community token &mdash; built to reward customers, not to sell dreams.</p></div>
     <div class="tok">
-      <img src="asset-35.png" alt="AFM token">
+      <img src="assets/img-7e2fa16e5d.png" alt="AFM token">
       <div><h3>Armaan FinMitra</h3><div class="tk">Ticker &middot; AFM</div>
         <p>AFM is a utility token for the Armaan FinMitra ecosystem, planned to reward customers for
         policy renewals, completed loan applications and financial planning sessions &mdash; with
@@ -923,7 +928,7 @@ gtag('config', 'G-3XEH3ZEG7V');
       <div class="tag">Free &middot; 2 minutes</div>
       <h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.8vw,46px);margin:14px 0 18px;line-height:1.1">
         Tell us what you need.<br><em style="font-style:italic;color:var(--gold2)">We will call you back.</em></h2>
-      <p style="color:var(--dim);font-size:15.5px;font-weight:300;max-width:44ch">
+      <p style="color:var(--dim);font-size:15.5px;font-weight:300;max-width:62ch">
         Fill this in and your message goes straight to Mr. Saikat Das on WhatsApp &mdash; usually
         answered within a few hours. No charges, no obligation, no sales pressure.</p>
       <p style="color:var(--dim);font-size:13.5px;margin-top:22px">Prefer to talk now?<br>
@@ -939,13 +944,13 @@ gtag('config', 'G-3XEH3ZEG7V');
         <select id="s" name="service"><option>Health Insurance</option><option>Life Insurance</option><option>Motor Insurance</option><option>Home Insurance</option><option>Fire &amp; Burglary</option><option>Travel Insurance</option><option>Other Insurance</option><option>Personal Loan</option><option>Home Loan</option><option>Business Loan</option><option>Gold Loan</option><option>Car / Two Wheeler Loan</option><option>Education Loan</option><option>Other Loan</option><option>Financial Advice</option><option>Claim / Renewal Help</option></select></div>
       <div class="row"><label for="m">Tell us a little more (optional)</label>
         <textarea id="m" name="message" placeholder="Amount needed, or what you want to know"></textarea></div>
-      <button class="btn btn--gold" type="submit">Send on WhatsApp &rarr;</button>
+      <button class="btn btn--gold" type="submit">Send on WhatsApp</button>
       <p class="alt">or email <a href="mailto:saikatdas01@zohomail.in">saikatdas01@zohomail.in</a></p>
     </form>
   </div></section>
 
   <section id="about"><div class="wrap about">
-    <div class="about__img"><img src="asset-36.jpg" alt="Armaan FinMitra office"></div>
+    <div class="about__img"><img src="assets/img-8641a0bd9c.jpg" alt="Armaan FinMitra office"></div>
     <div><div class="tag">Who you are talking to</div>
       <h2 style="margin-top:14px">A neighbour first,<br>an advisor second.</h2>
       <p>Armaan FinMitra was started with one simple idea: money decisions should not feel
@@ -978,17 +983,17 @@ gtag('config', 'G-3XEH3ZEG7V');
   </div></section>
 
   <section id="faq"><div class="wrap">
-    <div class="sec-head"><div><div class="tag">Questions we get every week</div>
+    <div class="sec-head"><div>
       <h2>Straight answers.</h2></div>
-      <p>If your question is not here, call <a href="tel:+919433834757" style="color:var(--gold2)">+91 94338 34757</a> — we answer on the phone, not in a call-back queue.</p></div>
+      <p>If your question is not here, call <a href="tel:+919433834757" style="color:var(--gold2)">+91 94338 34757</a>, we answer on the phone, not in a call-back queue.</p></div>
     <div class="faq__list">
       <details class="faq" open>
         <summary>Which insurance policies do you handle?</summary>
-        <div class="faq__a">Health, motor, life, home, fire and burglary, marine and transit, travel, workmen's compensation (WC) and contractors' plant and machinery (CPM). New policies, renewals and claims — all at one desk.</div>
+        <div class="faq__a">Health, motor, life, home, fire and burglary, marine and transit, travel, workmen's compensation (WC) and contractors' plant and machinery (CPM). New policies, renewals and claims, all at one desk.</div>
       </details>
       <details class="faq">
         <summary>What documents do I need for a health insurance policy?</summary>
-        <div class="faq__a">Aadhaar, PAN, a photograph and any existing policy or medical history. For a family floater, add the same for each member. Bring them once — we keep the file and reuse it at renewal.</div>
+        <div class="faq__a">Aadhaar, PAN, a photograph and any existing policy or medical history. For a family floater, add the same for each member. Bring them once, we keep the file and reuse it at renewal.</div>
       </details>
       <details class="faq">
         <summary>Do you help if my claim is rejected?</summary>
@@ -1026,7 +1031,7 @@ gtag('config', 'G-3XEH3ZEG7V');
   </div></section>
 
   <section id="visit"><div class="wrap">
-    <div class="sec-head"><div><div class="tag">Visit the office</div>
+    <div class="sec-head"><div>
       <h2>Come in, sit down, ask anything.</h2></div>
       <p>Lakshminagar, South Dumdum &mdash; close to Dum Dum metro on the Blue Line. Free consultation, no appointment needed.</p></div>
     <div class="contact__grid">
@@ -1041,9 +1046,9 @@ gtag('config', 'G-3XEH3ZEG7V');
       <div>
         <iframe title="Map to Armaan FinMitra, Lakshminagar, South Dumdum, Kolkata" src="https://maps.google.com/maps?q=22.6259494,88.4080787&amp;z=17&amp;hl=en&amp;output=embed" width="100%" height="330" style="border:0;border-radius:14px;display:block;filter:grayscale(.15)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
-          <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.6259494,88.4080787&amp;destination_place_id=ChIJ37ryIraf-DkRfrAF-TBr_gQ" target="_blank" rel="noopener">Get directions &rarr;</a>
+          <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.6259494,88.4080787&amp;destination_place_id=ChIJ37ryIraf-DkRfrAF-TBr_gQ" target="_blank" rel="noopener">Get directions</a>
           <a class="btn btn--ghost" href="https://maps.google.com/?cid=359842878316720254" target="_blank" rel="noopener">Find us on Google Maps</a>
-          <a class="btn btn--ghost" href="https://search.google.com/local/writereview?placeid=ChIJ37ryIraf-DkRfrAF-TBr_gQ" target="_blank" rel="noopener">Leave a review &rarr;</a>
+          <a class="btn btn--ghost" href="https://search.google.com/local/writereview?placeid=ChIJ37ryIraf-DkRfrAF-TBr_gQ" target="_blank" rel="noopener">Leave a review</a>
         </div>
       </div>
     </div>
@@ -1054,7 +1059,7 @@ gtag('config', 'G-3XEH3ZEG7V');
   <div>&copy; 2026 Armaan FinMitra &mdash; ( Financial Advisor, Consultant &amp; Service Provider )</div>
   <div style="margin-top:6px"><b>A/14, Laxmi Nagar, Lichu Bagan, South Dum Dum, Kolkata, West Bengal 700074</b> &middot; <a href="tel:+919433834757" style="color:var(--gold2)">+91 94338 34757</a> &middot; <a href="mailto:saikatdas01@zohomail.in" style="color:var(--gold2)">saikatdas01@zohomail.in</a></div>
   <div>Insurance &amp; loans are subject to the terms of the respective insurer / lender. Advice is free. <span style="opacity:.55">Site v8-LITE &middot; 16 Nov 2026</span></div>
-</div><div class="wrap" style="margin-top:10px"><a href="help.html" style="color:var(--gold2)">Help Center &rarr;</a></div></footer>
+</div><div class="wrap" style="margin-top:10px"><a href="help.html" style="color:var(--gold2)">Help Center</a></div></footer>
 
 <div class="fab">
   <a class="wa" href="https://wa.me/919433834757" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -1062,7 +1067,7 @@ gtag('config', 'G-3XEH3ZEG7V');
   <a class="ar" href="https://aratt.ai/message/91-9433834757" target="_blank" rel="noopener" aria-label="Chat on Arattai">
     <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 3C6.9 3 3 6.6 3 11c0 2.3 1.1 4.4 2.9 5.9L5 21l4.2-1.6c.9.2 1.8.3 2.8.3 5.1 0 9-3.6 9-8s-3.9-8-9-8zm0 13.9c-.8 0-1.6-.1-2.3-.3l-.4-.1-2.4.9.6-2.2-.3-.3C5.9 14.3 5 12.7 5 11c0-3.3 3.1-6 7-6s7 2.7 7 6-3.1 5.9-7 5.9z"/><text x="12" y="15" font-size="8" font-weight="700" text-anchor="middle" fill="#fff" font-family="sans-serif">A</text></svg></a>
   <a class="cl" href="tel:+919433834757" aria-label="Call">
-    <svg viewBox="0 0 24 24" fill="#241A02"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg></a>
+    <svg viewBox="0 0 24 24" fill="var(--ink)"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg></a>
 </div>
 <div class="mbar">
   <a href="tel:+919433834757">Call now</a>
