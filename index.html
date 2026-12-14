@@ -1062,7 +1062,7 @@ gtag('config', 'G-3XEH3ZEG7V');
 </div><div class="wrap fnote">
 <p><b>IRDAI Reg. No.:</b> <span class="regno">______</span> &middot; Armaan FinMitra is an IRDAI-licensed insurance agent/POSP and a loan facilitator for banks and NBFCs. Authorised insurers and loan partners are listed on request.</p>
 <p><b>Prohibition of rebates (Section 41, Insurance Act 1938):</b> no person shall allow or offer any rebate of commission or premium as an inducement to take out, renew or continue a policy. Insurance is the subject matter of solicitation. Loans are subject to eligibility and the lender&rsquo;s terms; we do not guarantee approval or any rate.</p>
-<p><a href="help.html">Help Center</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="disclosures.html">Disclosures &amp; Grievance</a></p></div></footer>
+<p><a href="help.html">Help Center</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="disclosures.html">Disclosures &amp; Grievance</a></p></div><div class="wrap" style="margin-top:10px"><a href="services.html" style="color:var(--gold2)">All services</a> &middot; <a href="help.html" style="color:var(--gold2)">Help Center</a></div></footer>
 
 <div class="fab">
   <a class="wa" href="https://wa.me/919433834757" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -1082,14 +1082,34 @@ gtag('config', 'G-3XEH3ZEG7V');
 document.getElementById('enq').addEventListener('submit', function (e) {
   e.preventDefault();
   var f = e.target;
-  var lines = ['Hello Armaan FinMitra,', '',
-    'Name: ' + (f.name.value || '-'),
-    'Phone: ' + (f.phone.value || '-'),
-    'Service: ' + f.service.value];
-  if (f.message.value.trim()) lines.push('', f.message.value.trim());
-  // Optional backup: paste your Google Apps Script web-app URL (see UPGRADE-NOTES.md) to save every lead in a Google Sheet.
-  var LEAD_ENDPOINT = '';
-  if (LEAD_ENDPOINT) { try { fetch(LEAD_ENDPOINT, {method:'POST', mode:'no-cors', body: JSON.stringify({name:f.name.value, phone:f.phone.value, service:f.service.value, message:f.message.value, page:location.href, at:new Date().toISOString()})}); } catch(_) {} }
+  var nmEl = f.elements['name'];
+  var phEl = f.elements['phone'];
+  var nm = (nmEl.value || '').trim();
+  var ph = (phEl.value || '').replace(/\D/g, '');
+  if (nm.length < 2) {
+    nmEl.setCustomValidity('Please enter your name');
+    nmEl.reportValidity(); nmEl.setCustomValidity(''); nmEl.focus(); return;
+  }
+  if (!/^[6-9]\d{9}$/.test(ph)) {
+    phEl.setCustomValidity('Please enter a valid 10-digit mobile number');
+    phEl.reportValidity(); phEl.setCustomValidity(''); phEl.focus(); return;
+  }
+  var svc = f.elements['service'].value;
+  var msg = (f.elements['message'].value || '').trim();
+  var LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyNuv0eB-a-zGtXgN1EOtS74F8DiO4V9K1gIK9YO_HJpJCC176M2jRkSIPFEo5-r3aJ/exec';
+  if (LEAD_ENDPOINT) {
+    try {
+      var body = new URLSearchParams();
+      body.set('name', nm); body.set('phone', ph); body.set('service', svc);
+      body.set('message', msg); body.set('source', 'home_form');
+      fetch(LEAD_ENDPOINT, { method: 'POST', mode: 'no-cors', body: body });
+    } catch (_) {}
+  }
+  if (typeof gtag === 'function') {
+    gtag('event', 'generate_lead', { source: 'home_form', service: svc });
+  }
+  var lines = ['Hello Armaan FinMitra,', '', 'Name: ' + nm, 'Phone: ' + ph, 'Service: ' + svc];
+  if (msg) lines.push('', msg);
   window.open('https://wa.me/919433834757?text=' + encodeURIComponent(lines.join('\n')), '_blank');
 });
 </script>
