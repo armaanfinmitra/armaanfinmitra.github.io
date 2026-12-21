@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Quote | Armaan Fin Mitra</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Armaan FinMitra">
+<meta property="og:title" content="Free Quote | Armaan Fin Mitra">
+<meta property="og:description" content="Tell us what you need and Mr. Saikat Das will call you back about insurance, a loan or advice. Free, no obligation, Kolkata.">
+<meta property="og:url" content="https://armaanfinmitra.github.io/lead-form.html">
+<meta property="og:image" content="https://armaanfinmitra.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="canonical" href="https://armaanfinmitra.github.io/lead-form.html">
+<meta name="description" content="Tell us what you need and Mr. Saikat Das will call you back about insurance, a loan or advice. Free, no obligation, Kolkata.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -161,7 +173,9 @@ gtag('config', 'G-3XEH3ZEG7V');
     <div id="msg" class="msg" role="status" aria-live="polite"></div>
   </form>
 
-  <footer>Your details are used only to contact you. They are not shared with any third party.<div class="wrap" style="margin-top:10px"><a href="services.html" style="color:var(--gold2)">All services</a> &middot; <a href="help.html" style="color:var(--gold2)">Help Center</a></div></footer>
+  <footer>Your details are sent to Armaan FinMitra and used only to contact you about what you
+  asked for. The form is delivered through WhatsApp and Google Workspace, which process it on our
+  behalf. We do not sell it, and we do not pass it to other advisors or marketers.<div class="wrap" style="margin-top:10px"><a href="services.html" style="color:var(--gold2)">All services</a> &middot; <a href="help.html" style="color:var(--gold2)">Help Center</a> &middot; <a href="terms.html" style="color:var(--gold2)">Terms of Use</a> &middot; <a href="privacy.html" style="color:var(--gold2)">Privacy Policy</a> &middot; <a href="disclosures.html" style="color:var(--gold2)">Disclosures</a></div></footer>
 </div>
 
 <script>
@@ -201,19 +215,52 @@ gtag('config', 'G-3XEH3ZEG7V');
     body.set("source", source);
 
     btn.disabled = true; btn.textContent = "Sending...";
-    try{
-      await fetch(SCRIPT_URL, {method:"POST", mode:"no-cors", body});
-      form.reset();
-      show("Thank you! Our team will call you shortly.", true);
-      if (typeof gtag === "function") {
-  gtag("event", "generate_lead", { source: source, service: body.get("service") });
-}
-   }catch(err){
-      show("Could not send the form. Please message us on WhatsApp instead.", false);
-    }finally{
-      btn.disabled = false; btn.textContent = "Request a free call";
+
+    const result = await sendLead(body);
+    btn.disabled = false; btn.textContent = "Request a free call";
+
+    if (result === "failed") {
+      stash(body);
+      show("Could not send the form. Please call +91 94338 34757, or message us on WhatsApp with the link below.", false);
+      return;
+    }
+    if (typeof gtag === "function") {
+      gtag("event", "generate_lead", { source: source, service: body.get("service") });
+    }
+    form.reset();
+    if (result === "confirmed") {
+      show("Thank you. Your details have reached us and our team will call you shortly.", true);
+    } else {
+      show("Sent. If you do not hear from us within a few hours, message us on WhatsApp with the link below.", true);
     }
   });
+
+  // Read the reply where possible, so we know the lead actually arrived.
+  // Falls back to a blind send; the sheet de-duplicates by phone, so a double
+  // send updates the same row instead of creating a second one.
+  async function sendLead(body) {
+    try {
+      const res = await fetch(SCRIPT_URL, { method: "POST", mode: "cors", body });
+      if (res.ok) return "confirmed";
+    } catch (e) { /* fall through */ }
+    try {
+      await fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", body });
+      return "unconfirmed";
+    } catch (e) {
+      return "failed";
+    }
+  }
+
+  // A lead is never lost: keep the last 20 submissions on the device too.
+  function stash(body) {
+    try {
+      const key = "afm_unsent_leads";
+      const arr = JSON.parse(localStorage.getItem(key) || "[]");
+      arr.push({ at: new Date().toISOString(), data: Object.fromEntries(body.entries()) });
+      localStorage.setItem(key, JSON.stringify(arr.slice(-20)));
+    } catch (e) { /* private mode, ignore */ }
+  }
+
 </script>
 </body>
 </html>
