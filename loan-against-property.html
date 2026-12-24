@@ -295,4 +295,183 @@ gap:16px;align-items:center;justify-content:space-between}
   <a href="https://aratt.ai/message/91-9433834757" target="_blank" rel="noopener">Arattai</a>
   <a href="lead-form.html?src=mobilebar" style="color:var(--gold2)">Quote</a>
 </div>
+<!-- ===== FinMitra free helper (added) ===== -->
+<style>
+/* FinMitra free helper — local answers only, no API, no data stored */
+.fm-fab{position:fixed;left:22px;bottom:26px;z-index:61;display:flex;align-items:center;gap:9px;
+background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--ink);border:0;cursor:pointer;
+padding:0 18px 0 14px;height:54px;border-radius:999px;font:500 14.5px var(--sans);
+box-shadow:0 14px 34px -10px rgba(0,0,0,.75);transition:.22s}
+.fm-fab:hover{transform:translateY(-2px)}
+.fm-fab svg{width:22px;height:22px;flex:0 0 22px}
+.fm-panel{position:fixed;left:22px;bottom:92px;z-index:62;width:370px;max-width:calc(100vw - 24px);
+height:min(560px,calc(100vh - 140px));display:none;flex-direction:column;overflow:hidden;
+background:var(--surface);border:1px solid var(--border);border-radius:18px;
+box-shadow:0 24px 60px -12px rgba(0,0,0,.85);color:var(--text);font-family:var(--sans)}
+.fm-panel.open{display:flex}
+.fm-head{display:flex;align-items:flex-start;gap:10px;padding:13px 14px;border-bottom:1px solid var(--border2)}
+.fm-head b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;color:var(--gold2)}
+.fm-head span{display:block;font-size:11.5px;color:var(--dim);margin-top:2px}
+.fm-head button{margin-left:auto;background:transparent;border:0;color:var(--dim);font-size:22px;line-height:1;cursor:pointer;padding:0 2px}
+.fm-log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:9px;background:var(--bg)}
+.fm-msg{max-width:88%;padding:10px 12px;border-radius:12px;font-size:13.8px;line-height:1.5;white-space:pre-line}
+.fm-msg.bot{background:var(--surface2);border:1px solid var(--border2);align-self:flex-start}
+.fm-msg.me{background:var(--gold);color:var(--ink);align-self:flex-end;font-weight:500}
+.fm-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px;background:var(--bg)}
+.fm-chip{font-size:12.5px;padding:7px 11px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--gold2);cursor:pointer}
+.fm-in{display:flex;gap:8px;padding:10px;border-top:1px solid var(--border2)}
+.fm-in input{flex:1;min-width:0;font:inherit;font-size:14px;color:var(--text);background:var(--bg);
+border:1px solid var(--border2);border-radius:999px;padding:11px 14px}
+.fm-in input::placeholder{color:var(--dim)}
+.fm-in input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.fm-in button{border:0;background:var(--gold);color:var(--ink);width:44px;height:44px;flex:0 0 44px;border-radius:50%;font-size:16px;cursor:pointer}
+@media(max-width:880px){
+  .fm-fab{left:12px;bottom:118px;height:48px;padding:0 15px 0 12px;font-size:13.5px}
+  .fm-panel{left:10px;right:10px;bottom:114px;width:auto;height:min(62vh,480px)}
+  html.fm-nombar .fm-fab{bottom:18px}
+  html.fm-nombar .fm-panel{bottom:14px;height:min(72vh,560px)}
+}
+</style>
+<button class="fm-fab" id="fmFab" aria-label="Open the free question helper">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-8 8H5l-2 2V12a8 8 0 018-8h2a8 8 0 018 8z"/><path d="M9.5 10.5a2.5 2.5 0 115 0c0 1.5-2.5 1.8-2.5 3.5"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>
+  Ask a question
+</button>
+<div class="fm-panel" id="fmPanel" role="dialog" aria-label="FinMitra question helper">
+  <div class="fm-head">
+    <div>
+      <b>FinMitra helper</b>
+      <span>Answers from this site · nothing is stored</span>
+    </div>
+    <button id="fmClose" aria-label="Close helper">&times;</button>
+  </div>
+  <div class="fm-log" id="fmLog"></div>
+  <div class="fm-chips" id="fmChips"></div>
+  <form class="fm-in" id="fmForm">
+    <input id="fmInput" type="text" placeholder="Type your question..." autocomplete="off" aria-label="Your question">
+    <button type="submit" aria-label="Send">&#10148;</button>
+  </form>
+</div>
+
+<script>
+/* FinMitra free helper: keyword matching over the site's own content.
+   No API key, no network call, no storage. Free forever. */
+(function(){
+const KB = [
+  {k:["home loan","housing loan","ghar ka loan","makan","house loan","home finance"],
+   a:"Home Loan: ₹5 lakh to ₹1 crore+ · up to 30 years · up to 90% funding · purchase, construction or renovation.\nDocuments: Aadhaar, PAN, income proof (salary slips or ITR), bank statement, property papers.\nApproval depends on the lender and your profile."},
+  {k:["personal loan","nijer loan","without collateral","unsecured","no security"],
+   a:"Personal Loan: ₹50,000 to ₹25 lakh · 12 to 60 months EMI · salaried and self-employed · fully online process.\nDocuments: Aadhaar, PAN, income proof, bank statement.\nRate and approval depend on your credit profile."},
+  {k:["business loan","msme","startup","dukan","shop loan","vyapar"],
+   a:"Business Loan: ₹1 lakh to ₹50 lakh · 12 to 60 months · for MSMEs and startups · fast approval.\nDocuments: Aadhaar, PAN, GST or business proof, bank statement, ITR."},
+  {k:["gold loan","sona","sone","gold"],
+   a:"Gold Loan: ₹10,000 to ₹50 lakh · up to 75% of value · up to 1 year · no CIBIL requirement.\nDocuments: Aadhaar, PAN, and the gold ornaments for valuation."},
+  {k:["car loan","vehicle loan","gaadi","four wheeler"],
+   a:"Car Loan: ₹1 lakh to ₹25 lakh · up to 7 years · on-road price finance · approvals often within 24 hours.\nDocuments: Aadhaar, PAN, income proof, bank statement, quotation."},
+  {k:["two wheeler","bike loan","scooter","motorcycle"],
+   a:"Two Wheeler Loan: bike and scooter finance with low down payment and quick documentation. Send us the model and city and we will tell you the EMI options available."},
+  {k:["tractor","kheti","farmer","agriculture"],
+   a:"Used Tractor Loan: ₹1 lakh to ₹10 lakh · up to 5 years · up to 80% funding · minimal documents.\nDocuments: Aadhaar, PAN, land or income proof, tractor details."},
+  {k:["education loan","student","college","padhai","study abroad"],
+   a:"Education Loan: ₹50,000 to ₹50 lakh+ · course period plus moratorium · collateral-free up to a limit · scholarship guidance.\nDocuments: Aadhaar, PAN, admission letter, fee structure, co-applicant income proof."},
+  {k:["lap","loan against property","property loan","mortgage"],
+   a:"Loan Against Property: ₹10 lakh to ₹5 crore · up to 15 years · residential and commercial · up to 70% LTV.\nDocuments: Aadhaar, PAN, property papers, income proof."},
+  {k:["machinery","machine loan","equipment finance"],
+   a:"Machinery Finance: ₹2 lakh to ₹1 crore · up to 5 years · up to 80% funding · built for MSMEs.\nDocuments: Aadhaar, PAN, machine quotation or invoice, business proof."},
+  {k:["commercial vehicle","truck","tempo","bus loan","cV loan","construction equipment","jcb finance"],
+   a:"Commercial Vehicle & Construction Equipment Loan: ₹5 lakh to ₹1 crore · 1 to 7 years · 80–90% funding · tax benefit.\nDocuments: Aadhaar, PAN, quotation, business or income proof."},
+  {k:["health insurance","mediclaim","hospital","medical insurance","family floater"],
+   a:"Health Insurance: cashless treatment at network hospitals · family floater covers everyone together · pre and post hospitalisation included.\nDocuments: Aadhaar, PAN, medical history, photograph.\nPremium depends on age, city and sum insured."},
+  {k:["motor insurance","bike insurance","car insurance","vehicle insurance","renewal of policy"],
+   a:"Motor Insurance: accident and third-party liability · No Claim Bonus carried forward · roadside assistance add-on.\nDocuments: RC, driving licence, previous policy, vehicle photos."},
+  {k:["life insurance","term plan","term insurance","80c"],
+   a:"Life Insurance: term and savings plans · large cover at low premium · tax benefit under 80C.\nDocuments: Aadhaar, PAN, income proof, medical test if the insurer asks."},
+  {k:["home insurance","house insurance","shop insurance","general insurance","dukan insurance"],
+   a:"Home / General Insurance: structure and contents covered · fire, theft, flood and natural calamity · repair cost reimbursed.\nDocuments: Aadhaar, PAN, property papers or item list."},
+  {k:["fire","burglary","theft","chori"],
+   a:"Fire & Burglary: fire, explosion and electrical damage · theft and break-in losses · stock and machinery also covered.\nDocuments: Aadhaar, PAN, shop or factory address, stock details."},
+  {k:["marine","transit","goods in transit","transport insurance"],
+   a:"Marine / Transit: goods moved by road, rail, sea or air · single trip or open policy · loss or damage while moving.\nDocuments: Aadhaar, PAN, invoice and bill of lading, goods list."},
+  {k:["cpm","plant and machinery","crane","mixer"],
+   a:"CPM Insurance: contractors' plant and machinery — JCB, crane, mixer — against breakdown and accidental damage.\nDocuments: Aadhaar, PAN, machine invoice, contract copy."},
+  {k:["wc","workmen","labour","worker insurance","employee compensation"],
+   a:"WC (Workmen Compensation) Insurance: compensation for injury at work · legal liability covered · required for factories, contracts and construction.\nDocuments: Aadhaar, PAN, employee list, work site details."},
+  {k:["travel insurance","visa","schengen","abroad","trip"],
+   a:"Travel Insurance: medical emergency abroad · trip cancellation and baggage loss · accepted for Schengen visa.\nDocuments: passport, ticket and visa, travel dates."},
+  {k:["document","papers","kagaz","what do i need","requirements"],
+   a:"Keep ready for most products: Aadhaar, PAN, address proof, last 3–6 months bank statement, salary slips or ITR, and photographs. Each product needs a little more — the insurance cards on this page list the exact documents."},
+  {k:["claim","settle","reimbursement","claim help"],
+   a:"We help with claims: paperwork, submission and follow-up with the insurer. Send the policy number, the incident date and the hospital or garage name, and we will tell you what the insurer needs."},
+  {k:["renewal","lapse","expire","due date"],
+   a:"For renewals we send a reminder before the due date so the policy does not lapse. If it has already lapsed, some policies can be revived within a window, sometimes with a medical check — send the policy number and lapse date."},
+  {k:["fee","charge","commission","free","cost","kitna paisa","paisa lagta"],
+   a:"Consultation and guidance are free. For loans we are paid by the lender; for insurance by the insurer. You pay only the EMI or the premium — nothing extra to us."},
+  {k:["cibil","credit score","credit history","score"],
+   a:"A higher credit score improves your rate and approval chances. A gold loan does not need CIBIL at all. We can check which products suit your score before you apply, so a rejection does not hurt the score further."},
+  {k:["how long","time","days","kitne din","approval time"],
+   a:"It varies. Gold and personal loans can move in a day or two when documents are ready; home loans and LAP take longer because of legal and technical checks. You get a realistic date after we see your papers."},
+  {k:["emi","monthly payment","instalment","installment"],
+   a:"EMI depends on amount, tenure and rate. Tell me the amount and how many months you are comfortable with, and I can show you roughly what the monthly payment looks like."},
+  {k:["contact","call","phone","whatsapp","number","address","office","email"],
+   a:"Tap the WhatsApp or Call button at the bottom of the screen and you reach us directly. Or fill the form under “Free consultation” and we call you back."},
+  {k:["hello","hi","namaste","namaskar","hey"],
+   a:"Namaste. Ask me about any insurance or loan on this site — for example “home loan documents”, “health insurance”, “gold loan” or “renewal”."},
+  {k:["thank","thanks","dhanyavad","shukriya"],
+   a:"You are welcome. For anything specific, tap WhatsApp — a person replies there."}
+];
+const FALLBACK = "I could only find an answer to questions about the insurance and loan products listed on this page. Try “home loan”, “gold loan”, “health insurance”, “documents”, “renewal” or “fees” — or tap WhatsApp at the bottom and a person will reply.\n\nThis helper gives general information only, not financial advice.";
+function botAnswer(q){
+  var t = " " + q.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ") + " ";
+  var best = null, bestScore = 0;
+  for (var i = 0; i < KB.length; i++){
+    var e = KB[i], score = 0;
+    for (var j = 0; j < e.k.length; j++){
+      var kk = e.k[j].toLowerCase();
+      if (t.indexOf(kk.length <= 3 ? " " + kk + " " : kk) !== -1) score += kk.length;
+    }
+    if (score > bestScore){ bestScore = score; best = e; }
+  }
+  return best ? best.a : FALLBACK;
+}
+if (!document.querySelector('.mbar')) document.documentElement.classList.add('fm-nombar');
+var panel = document.getElementById('fmPanel');
+var log = document.getElementById('fmLog');
+var chips = document.getElementById('fmChips');
+var CHIPS = ['Home loan', 'Gold loan', 'Health insurance', 'Documents needed', 'Fees', 'Renewal'];
+function addMsg(text, who){
+  var d = document.createElement('div');
+  d.className = 'fm-msg ' + who;
+  d.textContent = text;
+  log.appendChild(d);
+  log.scrollTop = log.scrollHeight;
+}
+function openChat(){
+  panel.classList.add('open');
+  if (!log.getAttribute('data-started')){
+    log.setAttribute('data-started','1');
+    addMsg('Namaste. I answer questions about the insurance and loan products on this site — no login, nothing stored.\n\nGeneral information only, not financial advice.', 'bot');
+    chips.innerHTML = CHIPS.map(function(c){ return '<button class="fm-chip" type="button">' + c + '</button>'; }).join('');
+  }
+  document.getElementById('fmInput').focus();
+}
+document.getElementById('fmFab').addEventListener('click', function(){
+  if (panel.classList.contains('open')) panel.classList.remove('open'); else openChat();
+});
+document.getElementById('fmClose').addEventListener('click', function(){ panel.classList.remove('open'); });
+chips.addEventListener('click', function(e){
+  var b = e.target.closest('.fm-chip');
+  if (!b) return;
+  addMsg(b.textContent, 'me');
+  setTimeout(function(){ addMsg(botAnswer(b.textContent), 'bot'); }, 160);
+});
+document.getElementById('fmForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var inp = document.getElementById('fmInput');
+  var q = inp.value.trim();
+  if (!q) return;
+  addMsg(q, 'me');
+  inp.value = '';
+  setTimeout(function(){ addMsg(botAnswer(q), 'bot'); }, 160);
+});
+})();
+</script>
 </body></html>
