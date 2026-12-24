@@ -1,0 +1,1422 @@
+{
+ "updated": "2026-12-24",
+ "count": 82,
+ "entries": [
+  {
+   "id": "ins-general-insurance",
+   "title": "General Insurance",
+   "keys": [
+    "general insurance",
+    "shop insurance",
+    "dukan insurance",
+    "contents insurance",
+    "home shop cover",
+    "general",
+    "insurance"
+   ],
+   "answer": "One policy that covers your home, shop and belongings.\nCovers: Home and shop contents covered; Theft, fire and natural calamity; Low premium, wide cover\nDocuments: Aadhaar, PAN, list of items / property details\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-fire-burglary",
+   "title": "Fire & Burglary",
+   "keys": [
+    "fire insurance",
+    "burglary",
+    "theft insurance",
+    "chori",
+    "aag",
+    "fire and burglary",
+    "shop fire",
+    "fire"
+   ],
+   "answer": "Protection against fire, theft and burglary losses.\nCovers: Fire, explosion and electrical damage; Theft and break-in losses; Stock and machinery also covered\nDocuments: Aadhaar, PAN, shop / factory address, stock details\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-health-insurance",
+   "title": "Health Insurance",
+   "keys": [
+    "health insurance",
+    "mediclaim",
+    "medical insurance",
+    "family floater",
+    "hospital",
+    "swasthya bima",
+    "health",
+    "insurance"
+   ],
+   "answer": "Cashless hospitalisation for you and your family.\nCovers: Cashless treatment at network hospitals; Family floater covers everyone together; Pre and post hospitalisation included\nDocuments: Aadhaar, PAN, medical history, photograph\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-motor-insurance",
+   "title": "Motor Insurance",
+   "keys": [
+    "motor insurance",
+    "car insurance",
+    "bike insurance",
+    "vehicle insurance",
+    "gaadi insurance",
+    "motor",
+    "insurance"
+   ],
+   "answer": "Car, bike and commercial vehicle cover, easy renewal.\nCovers: Accident and third-party liability; No Claim Bonus carried forward; Roadside assistance add-on\nDocuments: RC, driving licence, previous policy, vehicle photos\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-home-insurance",
+   "title": "Home Insurance",
+   "keys": [
+    "home insurance",
+    "house insurance",
+    "ghar insurance",
+    "home",
+    "insurance"
+   ],
+   "answer": "Safeguard the house you built with your savings.\nCovers: Structure and contents both covered; Fire, theft and flood damage; Repair cost reimbursed\nDocuments: Aadhaar, PAN, property papers, contents list\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-life-insurance",
+   "title": "Life Insurance",
+   "keys": [
+    "life insurance",
+    "term plan",
+    "term insurance",
+    "jeevan bima",
+    "80c",
+    "life",
+    "insurance"
+   ],
+   "answer": "Term and savings plans that protect your family.\nCovers: Large cover at low premium (term plan); Tax benefit under 80C; Savings and protection together\nDocuments: Aadhaar, PAN, income proof, medical test if needed\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-marine-transit",
+   "title": "Marine / Transit",
+   "keys": [
+    "marine insurance",
+    "transit insurance",
+    "goods in transit",
+    "transport insurance",
+    "maalsamaan",
+    "marine",
+    "transit"
+   ],
+   "answer": "Goods in transit by road, rail, sea or air.\nCovers: Road, rail, sea and air transit; Loss or damage while moving; Single trip or open policy\nDocuments: Aadhaar, PAN, invoice and bill of lading, goods list\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-cpm-insurance",
+   "title": "CPM Insurance",
+   "keys": [
+    "cpm",
+    "cpm insurance",
+    "plant and machinery",
+    "jcb",
+    "crane",
+    "mixer",
+    "contractor machine",
+    "insurance"
+   ],
+   "answer": "Contractors' plant and machinery cover.\nCovers: JCB, crane, mixer and plant covered; Breakdown and accidental damage; Essential for contractors\nDocuments: Aadhaar, PAN, machine invoice, contract copy\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-wc-insurance",
+   "title": "WC Insurance",
+   "keys": [
+    "wc insurance",
+    "workmen compensation",
+    "workmen",
+    "labour insurance",
+    "worker insurance",
+    "employee compensation",
+    "wc",
+    "insurance"
+   ],
+   "answer": "Workmen's compensation as required by law.\nCovers: Compensation for injury at work; Legal liability covered; Factories, contracts and construction\nDocuments: Aadhaar, PAN, employee list, work site details\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "ins-travel-insurance",
+   "title": "Travel Insurance",
+   "keys": [
+    "travel insurance",
+    "schengen",
+    "visa insurance",
+    "trip insurance",
+    "abroad travel",
+    "travel",
+    "insurance"
+   ],
+   "answer": "Domestic and international travel protection.\nCovers: Medical emergency abroad; Trip cancellation and baggage loss; Accepted for Schengen visa\nDocuments: Passport, ticket and visa, travel dates\n\nCall or WhatsApp +91 94338 34757 to start.",
+   "url": "index.html#insurance",
+   "follow": [],
+   "kind": "insurance-card"
+  },
+  {
+   "id": "loan-personal-loan",
+   "title": "Personal Loan",
+   "keys": [
+    "personal loan",
+    "unsecured loan",
+    "nijer loan",
+    "personal",
+    "loan"
+   ],
+   "answer": "For every need, without collateral\nTerms: ₹50,000 – ₹25 lakh; 12–60 month EMI; Salaried & self-employed; Full process online\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-commercial-vehicle-construction-equipment-loan",
+   "title": "Commercial Vehicle & Construction Equipment Loan",
+   "keys": [
+    "commercial vehicle loan",
+    "truck loan",
+    "tempo loan",
+    "bus loan",
+    "construction equipment loan",
+    "cv loan",
+    "jcb loan",
+    "commercial",
+    "vehicle",
+    "construction",
+    "equipment",
+    "loan"
+   ],
+   "answer": "A partner for your work, an engine for your income\nTerms: ₹5 lakh – ₹1 crore; Up to 80–90% funding*; 1–7 year tenure; Tax benefit\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-business-loan",
+   "title": "Business Loan",
+   "keys": [
+    "business loan",
+    "msme loan",
+    "startup loan",
+    "vyapar loan",
+    "business",
+    "loan"
+   ],
+   "answer": "Give your business its next lift\nTerms: ₹1 lakh – ₹50 lakh; For MSME and startups; 12–60 month tenure; Faster processing*\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-loan-against-property",
+   "title": "Loan Against Property",
+   "keys": [
+    "loan against property",
+    "lap",
+    "property loan",
+    "mortgage loan",
+    "loan",
+    "against",
+    "property"
+   ],
+   "answer": "Your property, your strength\nTerms: ₹10 lakh – ₹5 crore; Up to 15 year tenure; Residential & commercial; Up to 70% LTV*\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-home-loan",
+   "title": "Home Loan",
+   "keys": [
+    "home loan",
+    "housing loan",
+    "ghar ka loan",
+    "makan loan",
+    "house loan",
+    "home",
+    "loan"
+   ],
+   "answer": "Your own home, your own dream\nTerms: ₹5 lakh – ₹1 crore+; Up to 30 year tenure; Up to 90% funding*; Purchase, construction, renovation\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-used-tractor-loan",
+   "title": "Used Tractor Loan",
+   "keys": [
+    "tractor loan",
+    "used tractor",
+    "kheti loan",
+    "farmer loan",
+    "agriculture loan",
+    "used",
+    "tractor",
+    "loan"
+   ],
+   "answer": "Farming made easier, income made steadier\nTerms: ₹1 lakh – ₹10 lakh; Up to 5 year tenure; Up to 80% funding*; Minimum documents\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-gold-loan",
+   "title": "Gold Loan",
+   "keys": [
+    "gold loan",
+    "gold",
+    "sona",
+    "sone",
+    "jewellery loan",
+    "loan"
+   ],
+   "answer": "The gold stays with you, the money is in your hand\nTerms: ₹10,000 – ₹50 lakh; Up to 75% of value*; Up to 1 year tenure; No CIBIL score required*\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-car-loan",
+   "title": "Car Loan",
+   "keys": [
+    "car loan",
+    "four wheeler loan",
+    "gaadi loan",
+    "new car loan",
+    "car",
+    "loan"
+   ],
+   "answer": "A new car, a new journey\nTerms: ₹1 lakh – ₹25 lakh; Up to 7 year tenure; Approval in 24 hours*; On-road price finance\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-two-wheeler-loan",
+   "title": "Two Wheeler Loan",
+   "keys": [
+    "two wheeler loan",
+    "bike loan",
+    "scooter loan",
+    "motorcycle loan",
+    "two",
+    "wheeler",
+    "loan"
+   ],
+   "answer": "Your speed, your freedom\nTerms: ₹20,000 – ₹1.5 lakh; Up to 3 year tenure; Up to 95% funding*; Minimum documents\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-education-loan",
+   "title": "Education Loan",
+   "keys": [
+    "education loan",
+    "student loan",
+    "college loan",
+    "padhai loan",
+    "study loan",
+    "education",
+    "loan"
+   ],
+   "answer": "No interruption in your studies\nTerms: ₹50,000 – ₹50 lakh+; Course period + moratorium; Collateral-free up to a limit*; Scholarship guidance\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "loan-machinery-finance-loan",
+   "title": "Machinery Finance Loan",
+   "keys": [
+    "machinery loan",
+    "machine loan",
+    "equipment loan",
+    "machinery finance",
+    "machinery",
+    "finance",
+    "loan"
+   ],
+   "answer": "A new machine, a bigger output\nTerms: ₹2 lakh – ₹1 crore; Up to 5 year tenure; Up to 80% funding*; Made for MSME\n\nCall or WhatsApp +91 94338 34757 to check your eligibility.",
+   "url": "index.html#loans",
+   "follow": [],
+   "kind": "loan-card"
+  },
+  {
+   "id": "gold-loan",
+   "title": "Gold Loan",
+   "keys": [
+    "gold loan",
+    "gold",
+    "sona",
+    "sone",
+    "gold finance",
+    "jewellery loan",
+    "gold mortgage",
+    "loan"
+   ],
+   "answer": "Gold Loan — Gold stays with you. The money reaches your hand.\n\nA gold loan is the fastest secured borrowing most families have access to. The gold is pledged, not sold, and returns to you when the loan closes — so the jewellery stays in the family.\n\nTerms: ₹10,000 to ₹50 lakh against household gold; Up to about 75% of the assessed value, as permitted by regulation; Tenure commonly up to 12 months, renewable; No CIBIL score requirement at most lenders; Purity and weight assessed at the branch in front of you\n\nDocuments: Aadhaar and PAN; Address proof; The gold ornaments to be pledged; Bank details for disbursal\n\nFull page: gold-loan.html",
+   "url": "gold-loan.html",
+   "follow": [
+    "How is the value calculated?",
+    "Is my gold safe?",
+    "What if I cannot repay on time?",
+    "Can I take back a few ornaments before closing?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "gold-loan-how-is-the-value-calculated",
+   "title": "How is the value calculated?",
+   "keys": [
+    "value",
+    "calculated",
+    "gold",
+    "loan"
+   ],
+   "answer": "Weight multiplied by purity, then the lender applies a loan-to-value limit set by regulation. You should see the purity test and the valuation sheet before signing.\n\nMore on Gold Loan: gold-loan.html",
+   "url": "gold-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "gold-loan-is-my-gold-safe",
+   "title": "Is my gold safe?",
+   "keys": [
+    "gold",
+    "safe",
+    "loan"
+   ],
+   "answer": "Lenders store pledged gold in insured vaults and return it against the receipt on closure. Keep the receipt and the valuation slip carefully, and count the items at both ends.\n\nMore on Gold Loan: gold-loan.html",
+   "url": "gold-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "gold-loan-what-if-i-cannot-repay-on-time",
+   "title": "What if I cannot repay on time?",
+   "keys": [
+    "cannot",
+    "repay",
+    "time",
+    "gold",
+    "loan"
+   ],
+   "answer": "Most lenders allow renewal or part payment. If the loan stays unpaid well past the due date, the lender can auction the gold after the notice period in the agreement — so tell us early if repayment is tight.\n\nMore on Gold Loan: gold-loan.html",
+   "url": "gold-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "gold-loan-can-i-take-back-a-few-ornaments-before-c",
+   "title": "Can I take back a few ornaments before closing?",
+   "keys": [
+    "take",
+    "back",
+    "few",
+    "ornaments",
+    "before",
+    "closing",
+    "gold",
+    "loan"
+   ],
+   "answer": "Some lenders allow partial release against part repayment. It depends on the scheme, so ask before pledging if you may need one piece back.\n\nMore on Gold Loan: gold-loan.html",
+   "url": "gold-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "gold-loan-is-a-gold-loan-cheaper-than-a-personal-l",
+   "title": "Is a gold loan cheaper than a personal loan?",
+   "keys": [
+    "gold",
+    "loan",
+    "cheaper",
+    "personal"
+   ],
+   "answer": "Usually yes, because it is secured. But compare the processing fee and the interest computation method, not just the headline rate.\n\nMore on Gold Loan: gold-loan.html",
+   "url": "gold-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "personal-loan",
+   "title": "Personal Loan",
+   "keys": [
+    "personal loan",
+    "unsecured loan",
+    "loan without collateral",
+    "nijer loan",
+    "personal",
+    "loan"
+   ],
+   "answer": "Personal Loan — Personal loan, matched to your profile.\n\nThe same applicant can be rejected by one lender and approved by another, because each one reads income, credit history and employment type differently. We send your file where it actually fits.\n\nTerms: ₹50,000 to ₹25 lakh, depending on income and lender; 12 to 60 months repayment; Salaried and self-employed applicants; Processing from your documents, mostly online; Unsecured — no collateral, so the rate depends on your profile\n\nDocuments: Aadhaar and PAN; Latest salary slips or ITR; Bank statement for the last six months; Employment or business proof, and address proof\n\nFull page: personal-loan.html",
+   "url": "personal-loan.html",
+   "follow": [
+    "Does my CIBIL score decide everything?",
+    "Can I get a loan with a low score?",
+    "Can I prepay early?",
+    "How long does approval take?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "personal-loan-does-my-cibil-score-decide-everything",
+   "title": "Does my CIBIL score decide everything?",
+   "keys": [
+    "cibil",
+    "score",
+    "decide",
+    "everything",
+    "personal",
+    "loan"
+   ],
+   "answer": "It is the biggest single factor, but not the only one. Income stability, existing EMIs, age and employer category also matter. A score in the high 700s usually gets the best pricing.\n\nMore on Personal Loan: personal-loan.html",
+   "url": "personal-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "personal-loan-can-i-get-a-loan-with-a-low-score",
+   "title": "Can I get a loan with a low score?",
+   "keys": [
+    "get",
+    "loan",
+    "low",
+    "score",
+    "personal"
+   ],
+   "answer": "Some NBFCs lend to lower scores at a higher rate. Read the total cost, not just the EMI — processing fees and prepayment charges can change the picture completely.\n\nMore on Personal Loan: personal-loan.html",
+   "url": "personal-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "personal-loan-can-i-prepay-early",
+   "title": "Can I prepay early?",
+   "keys": [
+    "prepay",
+    "early",
+    "personal",
+    "loan"
+   ],
+   "answer": "Many lenders allow it after a few EMIs, sometimes with a charge. We check the foreclosure clause before you sign, not after.\n\nMore on Personal Loan: personal-loan.html",
+   "url": "personal-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "personal-loan-how-long-does-approval-take",
+   "title": "How long does approval take?",
+   "keys": [
+    "long",
+    "approval",
+    "take",
+    "personal",
+    "loan",
+    "approve",
+    "sanction",
+    "rejection"
+   ],
+   "answer": "It varies by lender — from the same day to a few working days. Approval is always the lender's decision, and no advisor can promise it.\n\nMore on Personal Loan: personal-loan.html",
+   "url": "personal-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "personal-loan-will-you-charge-me-for-this",
+   "title": "Will you charge me for this?",
+   "keys": [
+    "charge",
+    "personal",
+    "loan",
+    "fees",
+    "commission",
+    "free",
+    "cost",
+    "price",
+    "paisa"
+   ],
+   "answer": "Our consultation is free. If a lender pays a commission to the distributor on a disbursed loan, that is disclosed in the sanction terms — you never pay us a fee on top.\n\nMore on Personal Loan: personal-loan.html",
+   "url": "personal-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "business-loan",
+   "title": "Business Loan",
+   "keys": [
+    "business loan",
+    "msme loan",
+    "startup loan",
+    "vyapar loan",
+    "shop loan",
+    "business",
+    "loan"
+   ],
+   "answer": "Business Loan — Working capital that arrives before the order is lost.\n\nA trader waiting on a large order, a workshop that needs one more machine, a shop that must stock up before the season — the loan has to fit the cash cycle, not the other way round.\n\nTerms: ₹1 lakh to ₹50 lakh, depending on turnover and lender; 12 to 60 months, with structured repayment options; Unsecured options for established businesses, secured for larger amounts; MSME and startup focused schemes from banks and NBFCs; GST and bank-statement based assessment at many lenders\n\nDocuments: Aadhaar and PAN of the proprietor or partners; Business proof — GST registration, trade licence, Udyam; ITR for two to three years; Bank statement for the last six to twelve months; Financials, if the loan is large or secured\n\nFull page: business-loan.html",
+   "url": "business-loan.html",
+   "follow": [
+    "Can I get a business loan without collateral?",
+    "My business is new. Will any lender fund it?",
+    "What is the difference between a business loan and a working capital limit?",
+    "How long does it take?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "business-loan-can-i-get-a-business-loan-without-collat",
+   "title": "Can I get a business loan without collateral?",
+   "keys": [
+    "get",
+    "business",
+    "loan",
+    "without",
+    "collateral"
+   ],
+   "answer": "Yes, unsecured business loans exist for businesses with a clean repayment record and steady bank credits. The amount is smaller and the rate higher than a secured facility.\n\nMore on Business Loan: business-loan.html",
+   "url": "business-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "business-loan-my-business-is-new-will-any-lender-fund-",
+   "title": "My business is new. Will any lender fund it?",
+   "keys": [
+    "business",
+    "new",
+    "any",
+    "lender",
+    "fund",
+    "loan"
+   ],
+   "answer": "Some NBFCs and MSME schemes consider businesses under two years old, usually with a lower amount. A strong bank statement and a clear order book help more than a business plan document.\n\nMore on Business Loan: business-loan.html",
+   "url": "business-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "business-loan-what-is-the-difference-between-a-busines",
+   "title": "What is the difference between a business loan and a working capital limit?",
+   "keys": [
+    "difference",
+    "between",
+    "business",
+    "loan",
+    "working",
+    "capital",
+    "limit"
+   ],
+   "answer": "A term loan gives a lump sum repaid in EMIs. A working capital limit or overdraft lets you draw and repay as the cycle turns, which suits trading businesses better. We tell you which fits your cash flow.\n\nMore on Business Loan: business-loan.html",
+   "url": "business-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "business-loan-how-long-does-it-take",
+   "title": "How long does it take?",
+   "keys": [
+    "long",
+    "take",
+    "business",
+    "loan"
+   ],
+   "answer": "Unsecured loans can move in a few working days; secured facilities take longer because of valuation and legal checks. Approval is the lender's decision.\n\nMore on Business Loan: business-loan.html",
+   "url": "business-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "business-loan-do-you-help-with-msme-registration",
+   "title": "Do you help with MSME registration?",
+   "keys": [
+    "help",
+    "msme",
+    "registration",
+    "business",
+    "loan"
+   ],
+   "answer": "We can point you to the Udyam registration process and to schemes you may qualify for. Registration itself is free on the government portal.\n\nMore on Business Loan: business-loan.html",
+   "url": "business-loan.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "loan-against-property",
+   "title": "Loan Against Property",
+   "keys": [
+    "loan against property",
+    "lap",
+    "property loan",
+    "mortgage loan",
+    "makan loan",
+    "loan",
+    "against",
+    "property"
+   ],
+   "answer": "Loan Against Property — Your property can fund what the business needs.\n\nA loan against property gives you a large amount at a secured rate, and you keep using the property while you repay. It suits long-term needs that a personal loan is too small and too expensive for.\n\nTerms: ₹10 lakh to ₹5 crore, depending on valuation and income; Tenure up to 15 years, so the EMI stays manageable; Residential, commercial and industrial property accepted; Up to about 70% of the property value, as per lender policy; The property is mortgaged — you continue to occupy and use it\n\nDocuments: Aadhaar and PAN; Title deed and chain of documents; Latest property tax receipt and an occupancy certificate where applicable; ITR and financials for two to three years; Bank statement for the last six to twelve months\n\nFull page: loan-against-property.html",
+   "url": "loan-against-property.html",
+   "follow": [
+    "Loan against property or a home loan?",
+    "Can I pledge a property that is already rented out?",
+    "What is LTV?",
+    "How long does sanction take?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "loan-against-property-loan-against-property-or-a-home-loan",
+   "title": "Loan against property or a home loan?",
+   "keys": [
+    "loan",
+    "against",
+    "property",
+    "home"
+   ],
+   "answer": "A home loan must be used to buy, build or renovate a home and usually carries a lower rate. A loan against property can be used for any purpose but is priced higher. Using the wrong one can create a tax and compliance problem.\n\nMore on Loan Against Property: loan-against-property.html",
+   "url": "loan-against-property.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "loan-against-property-can-i-pledge-a-property-that-is-already-",
+   "title": "Can I pledge a property that is already rented out?",
+   "keys": [
+    "pledge",
+    "property",
+    "already",
+    "rented",
+    "out",
+    "loan",
+    "against"
+   ],
+   "answer": "Yes, many lenders accept a tenanted property, though the valuation and legal check take longer.\n\nMore on Loan Against Property: loan-against-property.html",
+   "url": "loan-against-property.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "loan-against-property-what-is-ltv",
+   "title": "What is LTV?",
+   "keys": [
+    "ltv",
+    "loan",
+    "against",
+    "property"
+   ],
+   "answer": "Loan to Value — the loan amount as a percentage of the property's assessed value. A higher LTV means a bigger loan but more scrutiny.\n\nMore on Loan Against Property: loan-against-property.html",
+   "url": "loan-against-property.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "loan-against-property-how-long-does-sanction-take",
+   "title": "How long does sanction take?",
+   "keys": [
+    "long",
+    "sanction",
+    "take",
+    "loan",
+    "against",
+    "property"
+   ],
+   "answer": "Technical and legal valuation add time, so expect a few weeks rather than a few days. Approval and the final amount are the lender's decision.\n\nMore on Loan Against Property: loan-against-property.html",
+   "url": "loan-against-property.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "loan-against-property-can-i-foreclose-early",
+   "title": "Can I foreclose early?",
+   "keys": [
+    "foreclose",
+    "early",
+    "loan",
+    "against",
+    "property"
+   ],
+   "answer": "Most lenders allow it, sometimes with a charge that varies by whether the loan is on a floating or fixed rate. We read that clause with you before you sign.\n\nMore on Loan Against Property: loan-against-property.html",
+   "url": "loan-against-property.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "home-insurance",
+   "title": "Home Insurance",
+   "keys": [
+    "home insurance",
+    "house insurance",
+    "ghar insurance",
+    "household insurance",
+    "home",
+    "insurance"
+   ],
+   "answer": "Home Insurance — The house you built, and everything inside it.\n\nA home policy is cheap compared to rebuilding. Most people insure the loan and forget the contents — furniture, appliances, jewellery, the shop stock at the back of the house.\n\nTerms: Structure — walls, roof, fittings against fire, flood and collapse; Contents — furniture, electronics, clothing and valuables; Theft and burglary, including attempted break-in damage; Natural calamity — storm, flood, landslide, earthquake where offered; Rent for alternate accommodation while the house is repaired, on some plans\n\nDocuments: Aadhaar and PAN; Property papers or the latest tax receipt; A list of contents with approximate values; Photographs of the property, if the insurer asks\n\nFull page: home-insurance.html",
+   "url": "home-insurance.html",
+   "follow": [
+    "What is usually not covered?",
+    "Can a tenant insure?",
+    "How is the sum insured decided?",
+    "Does it cover the shop downstairs?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "home-insurance-what-is-usually-not-covered",
+   "title": "What is usually not covered?",
+   "keys": [
+    "usually",
+    "not",
+    "covered",
+    "home",
+    "insurance"
+   ],
+   "answer": "Normal wear and tear, deliberate damage, and anything the policy excludes in writing — often including damage while the house is unoccupied for long periods. Always read the exclusions list.\n\nMore on Home Insurance: home-insurance.html",
+   "url": "home-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "home-insurance-can-a-tenant-insure",
+   "title": "Can a tenant insure?",
+   "keys": [
+    "tenant",
+    "insure",
+    "home",
+    "insurance"
+   ],
+   "answer": "Yes. A tenant can insure contents only. The structure is the owner's responsibility.\n\nMore on Home Insurance: home-insurance.html",
+   "url": "home-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "home-insurance-how-is-the-sum-insured-decided",
+   "title": "How is the sum insured decided?",
+   "keys": [
+    "sum",
+    "insured",
+    "decided",
+    "home",
+    "insurance"
+   ],
+   "answer": "For the structure, it is the cost of rebuilding, not the market price of the flat. For contents, it is the replacement value of what you own. Under-insuring is the most common mistake.\n\nMore on Home Insurance: home-insurance.html",
+   "url": "home-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "home-insurance-does-it-cover-the-shop-downstairs",
+   "title": "Does it cover the shop downstairs?",
+   "keys": [
+    "cover",
+    "shop",
+    "downstairs",
+    "home",
+    "insurance"
+   ],
+   "answer": "Only if the policy is written to include commercial use or stock. A standard home policy will not pay for business stock, so tell us if you run a shop from the premises.\n\nMore on Home Insurance: home-insurance.html",
+   "url": "home-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "home-insurance-is-flood-cover-included",
+   "title": "Is flood cover included?",
+   "keys": [
+    "flood",
+    "cover",
+    "included",
+    "home",
+    "insurance"
+   ],
+   "answer": "Flood and storm cover is commonly available but the wording differs between insurers. We check the clause for your area rather than assuming.\n\nMore on Home Insurance: home-insurance.html",
+   "url": "home-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "health-insurance",
+   "title": "Health Insurance",
+   "keys": [
+    "health insurance",
+    "mediclaim",
+    "medical insurance",
+    "family floater",
+    "hospital insurance",
+    "swasthya bima",
+    "health",
+    "insurance"
+   ],
+   "answer": "Health Insurance — Health insurance that actually pays when the hospital asks.\n\nOne hospital bill can undo ten years of saving. We help you pick a health policy that matches your family, your budget and the hospitals you actually use — and we stay with you at claim time.\n\nTerms: Hospitalisation charges — room, ICU, nursing and surgeon fees; Cashless treatment at the insurer's network hospitals; Pre-hospitalisation and post-hospitalisation expenses; Day-care procedures that do not need a full-night stay; Ambulance charges and specified domiciliary treatment\n\nDocuments: Aadhaar and PAN; Recent photograph; Existing medical history, if any; Details of an existing policy, if you are porting or topping up\n\nFull page: health-insurance.html",
+   "url": "health-insurance.html",
+   "follow": [
+    "What is a waiting period?",
+    "Family floater or individual policies?",
+    "How does cashless work?",
+    "Can I move my existing policy?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "health-insurance-what-is-a-waiting-period",
+   "title": "What is a waiting period?",
+   "keys": [
+    "waiting",
+    "period",
+    "health",
+    "insurance"
+   ],
+   "answer": "Most policies do not pay for a listed illness in the first 30 to 90 days, and pre-existing diseases usually have a waiting period of two to four years. The exact terms are set by the insurer, so read the policy wording before you buy.\n\nMore on Health Insurance: health-insurance.html",
+   "url": "health-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "health-insurance-family-floater-or-individual-policies",
+   "title": "Family floater or individual policies?",
+   "keys": [
+    "family",
+    "floater",
+    "individual",
+    "policies",
+    "health",
+    "insurance"
+   ],
+   "answer": "A floater shares one sum insured across the family and is usually cheaper for a young family. Individual policies cost more but each member keeps their own cover. We compare both on your actual premium.\n\nMore on Health Insurance: health-insurance.html",
+   "url": "health-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "health-insurance-how-does-cashless-work",
+   "title": "How does cashless work?",
+   "keys": [
+    "cashless",
+    "work",
+    "health",
+    "insurance"
+   ],
+   "answer": "You show the policy card at a network hospital, the hospital sends a pre-authorisation request, and the insurer approves a limit before treatment. Non-network hospitals work on reimbursement, where you pay first and claim later.\n\nMore on Health Insurance: health-insurance.html",
+   "url": "health-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "health-insurance-can-i-move-my-existing-policy",
+   "title": "Can I move my existing policy?",
+   "keys": [
+    "move",
+    "existing",
+    "policy",
+    "health",
+    "insurance"
+   ],
+   "answer": "Yes. Porting to another insurer keeps your accumulated waiting periods, provided you apply before the renewal date. Insurers can still underwrite the risk, so do this a few weeks before renewal, not after.\n\nMore on Health Insurance: health-insurance.html",
+   "url": "health-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "health-insurance-do-you-help-with-claims",
+   "title": "Do you help with claims?",
+   "keys": [
+    "help",
+    "claims",
+    "health",
+    "insurance",
+    "claim",
+    "settlement",
+    "reimbursement",
+    "cashless"
+   ],
+   "answer": "Yes. We help with the pre-authorisation paperwork, follow up with the insurer's desk and tell you what documents the hospital needs. Claim settlement is always the insurer's decision.\n\nMore on Health Insurance: health-insurance.html",
+   "url": "health-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "life-insurance",
+   "title": "Life Insurance",
+   "keys": [
+    "life insurance",
+    "term plan",
+    "term insurance",
+    "jeevan bima",
+    "life cover",
+    "life",
+    "insurance"
+   ],
+   "answer": "Life Insurance — Life cover is not an investment. It is a promise kept.\n\nMost people are sold an expensive savings plan when what they needed was a plain term cover. We show you both, with the numbers, and let you decide without pressure.\n\nTerms: Term plan — large cover at a low premium, paid to the nominee on death; Savings and endowment plans — cover plus a maturity amount; Riders such as critical illness and accidental death benefit; Tax benefit under Section 80C, subject to the limits in force\n\nDocuments: Aadhaar and PAN; Income proof — salary slip, ITR or bank statement; Nominee details; Medical tests, if the insurer asks for them\n\nFull page: life-insurance.html",
+   "url": "life-insurance.html",
+   "follow": [
+    "Term plan or savings plan?",
+    "How much cover is enough?",
+    "Will I need a medical test?",
+    "What happens if I stop paying?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "life-insurance-term-plan-or-savings-plan",
+   "title": "Term plan or savings plan?",
+   "keys": [
+    "term",
+    "plan",
+    "savings",
+    "life",
+    "insurance"
+   ],
+   "answer": "If the goal is protection, a term plan gives far more cover per rupee. A savings plan bundles insurance with a maturity value, and usually pays a smaller cover for a much higher premium. We compare both side by side.\n\nMore on Life Insurance: life-insurance.html",
+   "url": "life-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "life-insurance-how-much-cover-is-enough",
+   "title": "How much cover is enough?",
+   "keys": [
+    "much",
+    "cover",
+    "enough",
+    "life",
+    "insurance"
+   ],
+   "answer": "A common starting point is ten to fifteen times annual income, plus the outstanding loans. The right number depends on your dependents, their ages and your liabilities.\n\nMore on Life Insurance: life-insurance.html",
+   "url": "life-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "life-insurance-will-i-need-a-medical-test",
+   "title": "Will I need a medical test?",
+   "keys": [
+    "medical",
+    "test",
+    "life",
+    "insurance"
+   ],
+   "answer": "Above a certain age and sum assured, insurers ask for tests. A clean report usually means a better rate. Declaring health honestly at proposal stage is what protects the claim later.\n\nMore on Life Insurance: life-insurance.html",
+   "url": "life-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "life-insurance-what-happens-if-i-stop-paying",
+   "title": "What happens if I stop paying?",
+   "keys": [
+    "happens",
+    "stop",
+    "paying",
+    "life",
+    "insurance"
+   ],
+   "answer": "A policy can lapse or acquire a paid-up value depending on the plan and how many years you paid. Lapsing a savings plan usually loses money, so speak to us before skipping a premium.\n\nMore on Life Insurance: life-insurance.html",
+   "url": "life-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "life-insurance-do-you-guarantee-a-claim-will-be-paid",
+   "title": "Do you guarantee a claim will be paid?",
+   "keys": [
+    "guarantee",
+    "claim",
+    "paid",
+    "life",
+    "insurance",
+    "settlement",
+    "reimbursement",
+    "cashless"
+   ],
+   "answer": "No. The insurer decides. What we can do is make sure the proposal form is filled honestly, the nominee is correct and the documents are complete — which is where most claims go wrong.\n\nMore on Life Insurance: life-insurance.html",
+   "url": "life-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "motor-insurance",
+   "title": "Motor Insurance",
+   "keys": [
+    "motor insurance",
+    "car insurance",
+    "bike insurance",
+    "two wheeler insurance",
+    "vehicle insurance",
+    "gaadi insurance",
+    "motor",
+    "insurance"
+   ],
+   "answer": "Motor Insurance — Motor insurance, renewed before it lapses.\n\nA lapsed motor policy means paying a fresh inspection and losing your No Claim Bonus. We handle car, bike and commercial vehicle cover — renewal reminders included, so you never pay for our forgetfulness.\n\nTerms: Third-party liability — mandatory for every vehicle on the road; Own damage — accident, fire, theft and natural calamity; No Claim Bonus carried forward at renewal; Add-ons such as zero depreciation, engine protect and roadside assistance; Personal accident cover for the owner-driver\n\nDocuments: Registration certificate (RC); Driving licence; Previous policy, if renewing; Photographs of the vehicle for a fresh policy\n\nFull page: motor-insurance.html",
+   "url": "motor-insurance.html",
+   "follow": [
+    "What is No Claim Bonus?",
+    "My policy has already expired. What now?",
+    "Is zero depreciation worth it?",
+    "How is IDV decided?"
+   ],
+   "kind": "service"
+  },
+  {
+   "id": "motor-insurance-what-is-no-claim-bonus",
+   "title": "What is No Claim Bonus?",
+   "keys": [
+    "no",
+    "claim",
+    "bonus",
+    "motor",
+    "insurance",
+    "settlement",
+    "reimbursement",
+    "cashless"
+   ],
+   "answer": "A discount on your own-damage premium that grows for every claim-free year. It is attached to the policyholder, not the vehicle, so it can be transferred when you buy a new vehicle if the paperwork is done correctly.\n\nMore on Motor Insurance: motor-insurance.html",
+   "url": "motor-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "motor-insurance-my-policy-has-already-expired-what-now",
+   "title": "My policy has already expired. What now?",
+   "keys": [
+    "policy",
+    "already",
+    "expired",
+    "now",
+    "motor",
+    "insurance"
+   ],
+   "answer": "Insurers allow renewal within a short grace period without inspection. After that, the vehicle needs a physical inspection and the No Claim Bonus is usually lost. Tell us the expiry date and we will tell you where you stand.\n\nMore on Motor Insurance: motor-insurance.html",
+   "url": "motor-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "motor-insurance-is-zero-depreciation-worth-it",
+   "title": "Is zero depreciation worth it?",
+   "keys": [
+    "zero",
+    "depreciation",
+    "worth",
+    "motor",
+    "insurance"
+   ],
+   "answer": "It removes the depreciation cut on plastic, rubber and metal parts, so a claim pays more. It suits newer vehicles. On an old vehicle the extra premium often does not justify itself.\n\nMore on Motor Insurance: motor-insurance.html",
+   "url": "motor-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "motor-insurance-how-is-idv-decided",
+   "title": "How is IDV decided?",
+   "keys": [
+    "idv",
+    "decided",
+    "motor",
+    "insurance"
+   ],
+   "answer": "Insured Declared Value is the current market value of the vehicle. A higher IDV means a higher claim but a higher premium. We set it with you rather than letting it default.\n\nMore on Motor Insurance: motor-insurance.html",
+   "url": "motor-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "motor-insurance-can-i-claim-without-a-surveyor-visit",
+   "title": "Can I claim without a surveyor visit?",
+   "keys": [
+    "claim",
+    "without",
+    "surveyor",
+    "visit",
+    "motor",
+    "insurance",
+    "settlement",
+    "reimbursement",
+    "cashless"
+   ],
+   "answer": "Small claims are often settled through a photo-based self-inspection. Larger claims need a surveyor. Either way, the insurer decides.\n\nMore on Motor Insurance: motor-insurance.html",
+   "url": "motor-insurance.html",
+   "follow": [],
+   "kind": "service-faq"
+  },
+  {
+   "id": "faq-what-does-armaan-finmitra-do",
+   "title": "What does Armaan FinMitra do?",
+   "keys": [
+    "armaan",
+    "finmitra",
+    "faq"
+   ],
+   "answer": "We are an insurance and loan advisory based in South Dum Dum, Kolkata. We help with 10+ insurance types (health, motor, life, home, fire, marine, CPM, WC, travel) and 11 loan categories, plus claim assistance and policy renewal.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-where-is-your-office",
+   "title": "Where is your office?",
+   "keys": [
+    "office",
+    "faq",
+    "address",
+    "location",
+    "where",
+    "hours",
+    "timing",
+    "open",
+    "visit"
+   ],
+   "answer": "A/14, Laxmi Nagar, Lichu Bagan, South Dum Dum, Kolkata 700074. We are open Monday to Saturday, 10 AM to 8 PM, and closed on Sunday.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-how-do-i-contact-you",
+   "title": "How do I contact you?",
+   "keys": [
+    "contact",
+    "faq",
+    "call",
+    "phone",
+    "whatsapp",
+    "number",
+    "email",
+    "telegram",
+    "arattai"
+   ],
+   "answer": "Call or WhatsApp +91 94338 34757. Consultation is free.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-do-you-charge-for-advice",
+   "title": "Do you charge for advice?",
+   "keys": [
+    "charge",
+    "advice",
+    "faq",
+    "fees",
+    "commission",
+    "free",
+    "cost",
+    "price",
+    "paisa"
+   ],
+   "answer": "No. Consultation and guidance are free. You pay only the insurer's premium or the lender's interest.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-can-you-help-with-a-claim",
+   "title": "Can you help with a claim?",
+   "keys": [
+    "help",
+    "claim",
+    "faq",
+    "settlement",
+    "reimbursement",
+    "cashless"
+   ],
+   "answer": "Yes. We assist with paperwork, submission and follow-up with the insurer until settlement.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-which-documents-do-i-need-for-health-ins",
+   "title": "Which documents do I need for health insurance?",
+   "keys": [
+    "documents",
+    "health",
+    "insurance",
+    "faq",
+    "papers",
+    "kagaz",
+    "requirements",
+    "what to bring",
+    "aadhaar",
+    "pan",
+    "kyc",
+    "photo"
+   ],
+   "answer": "Aadhaar, PAN, a photograph and your medical history. For motor insurance: RC, driving licence, previous policy and vehicle photos.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-do-you-help-with-loan-approvals",
+   "title": "Do you help with loan approvals?",
+   "keys": [
+    "help",
+    "loan",
+    "approvals",
+    "faq",
+    "approval",
+    "approve",
+    "sanction",
+    "rejection"
+   ],
+   "answer": "Yes. We match your profile to the right bank or NBFC across personal, business, home, loan against property, gold, car, education and machinery loans.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-can-you-renew-my-existing-policy",
+   "title": "Can you renew my existing policy?",
+   "keys": [
+    "renew",
+    "existing",
+    "policy",
+    "faq",
+    "renewal",
+    "lapse",
+    "expire",
+    "due"
+   ],
+   "answer": "Yes, any insurer's policy. We send renewal reminders so your cover never lapses.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-do-you-handle-workmen-s-compensation-wc-",
+   "title": "Do you handle workmen's compensation (WC) and CPM cover?",
+   "keys": [
+    "handle",
+    "workmen",
+    "compensation",
+    "wc",
+    "cpm",
+    "cover",
+    "faq",
+    "labour",
+    "worker"
+   ],
+   "answer": "Yes, for factories, contractors and construction sites.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "faq-do-you-serve-customers-outside-kolkata",
+   "title": "Do you serve customers outside Kolkata?",
+   "keys": [
+    "serve",
+    "customers",
+    "outside",
+    "kolkata",
+    "faq",
+    "service area",
+    "outside kolkata",
+    "all india",
+    "other city",
+    "bharat",
+    "delhi",
+    "mumbai",
+    "bangalore",
+    "bengaluru",
+    "chennai",
+    "hyderabad",
+    "pune",
+    "bihar",
+    "assam",
+    "up",
+    "pan india"
+   ],
+   "answer": "Yes. We work with families and businesses across West Bengal and pan-India, online.",
+   "url": "faq.html",
+   "follow": [],
+   "kind": "faq"
+  },
+  {
+   "id": "deals",
+   "title": "Deals and offers",
+   "keys": [
+    "deals",
+    "offers",
+    "discount",
+    "cashback",
+    "credit card",
+    "mutual fund",
+    "demat",
+    "digital gold",
+    "partner offer"
+   ],
+   "answer": "We list partner deals on the Deals page: Aditya Birla Digital Gold; Amex Smart Earn Credit Card; AU Bank Credit Card; Axis Mutual Funds; Bajaj Mutual Funds; Buddy Score; CheQ Payment Gateway; Credit Mantri; Angel One Demat; m.Stock Demat; Appreciate Demat; Aditya Birla Home Loan.\n\nSee all offers: deals.html",
+   "url": "deals.html",
+   "follow": [
+    "credit card offers",
+    "mutual fund SIP"
+   ],
+   "kind": "deals"
+  },
+  {
+   "id": "advisor",
+   "title": "Who is the advisor?",
+   "keys": [
+    "advisor",
+    "who",
+    "owner",
+    "proprietor",
+    "founder",
+    "saikat",
+    "saikat das",
+    "person",
+    "team"
+   ],
+   "answer": "The advisor is Mr. Saikat Das, based in South Dum Dum, Kolkata. Service area: Bharat (all India).\nCall or WhatsApp +91 94338 34757.",
+   "url": "help.html",
+   "follow": [],
+   "kind": "site"
+  },
+  {
+   "id": "disclosures",
+   "title": "Disclosures, IRDAI and complaints",
+   "keys": [
+    "irdai",
+    "disclosure",
+    "disclosures",
+    "complaint",
+    "grievance",
+    "rebate",
+    "ombudsman",
+    "bima bharosa",
+    "rbi",
+    "regulation",
+    "regulated",
+    "licence",
+    "license",
+    "how are you paid"
+   ],
+   "answer": "Armaan FinMitra is an advisory and distribution service for insurance and loans; we do not issue policies or lend money ourselves. Advice is free — we are paid by the insurer or lender only if a policy or loan is issued. Insurance complaints: IRDAI Bima Bharosa (bimabharosa.irdai.gov.in), helpline 155255 or 1800 4254 732, or the Insurance Ombudsman (cioins.co.in). Loan complaints: the lender's grievance officer, then RBI (cms.rbi.org.in).\nFull details: disclosures.html",
+   "url": "disclosures.html",
+   "follow": [],
+   "kind": "site"
+  }
+ ]
+}
