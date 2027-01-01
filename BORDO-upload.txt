@@ -1,8 +1,0 @@
-llms.txt fix - 2027-01-01 (P-001 dispute)
-
-Claude er dispute: llms.txt line 3 e "IRDAI-licensed insurance agent/POSP" ar "Lakshminagar" chhilo.
-Thik kora hoyeche:
-- "IRDAI-licensed insurance agent/POSP and loan facilitator for banks and NBFCs." -> "Loan facilitator for banks and NBFCs; authorised insurers and loan partners are listed on request."
-- "Lakshminagar" -> "Laxmi Nagar"
-
-Upload: armaanfinmitra.github.io repo -> Add file -> Upload files -> llms.txt -> Commit.
