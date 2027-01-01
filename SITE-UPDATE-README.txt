@@ -1,14 +1,19 @@
-Armaan FinMitra site — update pack, 29 December 2026
+Armaan FinMitra - IRDAI claim removal (H-001), 2027-01-01
 
-Upload these files to the root of the GitHub repo (replace the existing files, add llms.txt).
+What changed in these 10 files:
+- Removed the footer line "IRDAI Reg. No.: ______" (9 pages) and the
+  "IRDAI registration: ask us for our agent/POSP registration number..." sentence
+  with its FILL comment (index.html).
+- Replaced the "Armaan FinMitra is an IRDAI-licensed insurance agent/POSP and a
+  loan facilitator for banks and NBFCs..." line with:
+  "Armaan FinMitra is a loan facilitator for banks and NBFCs. Authorised insurers
+  and loan partners are listed on request."
+- Everything else is unchanged: Section 41 (prohibition of rebates) line,
+  the solicitation line, the loan disclaimer, links and scripts.
 
-In this pack (all changes from 29 Dec):
-1. SEO fixes (from the earlier zip)
-   - FAQ page linked from the nav and footer of every page (it was an orphan)
-   - BreadcrumbList schema on 15 pages
-   - services.html: three new H2 sections + ItemList schema (391 -> 741 words)
-   - lang="en-IN" on every page
-   - llms.txt added
-2. Answer-first paragraphs on the 8 service pages
-   - A 2-sentence direct answer right under the H1, naming Armaan FinMitra and
-     Lakshminagar, South Dum Dum, Kolkata (for AI search and featured snippets)
+Why: the site claimed an IRDAI licence with no registration number (H-001, disputed).
+Put the licence wording back only when the agent/POSP status, insurer name and
+code are confirmed, and the insurer's compliance team has seen the wording.
+
+Upload: drag these 10 files into the root of armaanfinmitra/armaanfinmitra.github.io
+(GitHub web: Add file -> Upload files), then commit.
