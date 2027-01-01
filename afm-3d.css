@@ -109,3 +109,99 @@ header.is-stuck{box-shadow:0 22px 44px -32px #000,0 1px 0 rgba(212,167,58,.18)}
   .btn--gold::after{display:none}
   .sec-head::after{transform:scaleX(1);transition:none}
 }
+
+/* ============================================================
+   Part 2 — flip cards, EMI calculator, video coverflow,
+   page transitions
+   ============================================================ */
+
+/* 11 — 3D flip insurance cards */
+.ins.flip{background:transparent;border:0;overflow:visible;perspective:1200px}
+.ins__in{display:grid;transform-style:preserve-3d;
+  transition:transform .75s cubic-bezier(.2,.7,.3,1);will-change:transform}
+.ins__face{grid-area:1/1;border-radius:16px;border:1px solid var(--border2);
+  background:var(--surface);overflow:hidden;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden}
+.ins__back{transform:rotateY(180deg);display:flex;flex-direction:column;
+  justify-content:center;gap:12px;padding:26px 22px;
+  background:linear-gradient(180deg,var(--surface2),var(--surface));
+  border-color:var(--border)}
+.ins__back h3{font-size:19px;margin:0}
+.ins__back .ins__hi{margin:0}
+.ins__back .ins__desc{margin:0}
+.ins__back .btn{margin-top:6px;justify-content:center}
+.ins.flip:hover .ins__in,.ins.flip.is-flipped .ins__in{transform:rotateY(180deg)}
+.ins.flip:focus-within .ins__in{transform:rotateY(180deg)}
+
+/* 12 — EMI calculator */
+.calc{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:stretch;
+  background:linear-gradient(180deg,var(--surface2),var(--surface));
+  border:1px solid var(--border);border-radius:22px;padding:30px;perspective:1200px}
+.calc__in{display:flex;flex-direction:column;justify-content:center;gap:26px}
+.calc__f{display:grid;gap:4px}
+.calc__f label{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.calc__f output{font-family:var(--serif);font-size:26px;color:var(--gold2);line-height:1.1}
+.calc input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;
+  border-radius:99px;outline:none;cursor:pointer;margin-top:6px;
+  background:linear-gradient(90deg,var(--gold) var(--p,50%),rgba(255,255,255,.10) var(--p,50%))}
+.calc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;
+  border-radius:50%;border:0;cursor:grab;
+  background:linear-gradient(180deg,var(--gold2),var(--gold));
+  box-shadow:0 6px 18px -6px var(--gold-70),0 0 0 4px rgba(212,167,58,.14)}
+.calc input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;
+  background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.calc input[type=range]:focus-visible{outline:2px solid var(--gold2);outline-offset:8px}
+.calc__out{border-radius:18px;padding:26px;background:rgba(8,15,31,.55);
+  border:1px solid var(--border);display:flex;flex-direction:column;
+  justify-content:center;gap:12px}
+.calc__out>span{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.calc__out>b{font-family:var(--serif);font-size:clamp(34px,4.4vw,50px);color:var(--gold2);
+  line-height:1;font-variant-numeric:tabular-nums}
+.calc__row{display:flex;justify-content:space-between;gap:12px;
+  border-top:1px solid var(--border2);padding-top:10px;font-size:14px;color:var(--dim)}
+.calc__row b{color:var(--text);font-weight:500;font-variant-numeric:tabular-nums}
+.calc__note{margin-top:16px;font-size:13px;color:var(--dim)}
+.calc__note a{color:var(--gold2)}
+@media (max-width:880px){.calc{grid-template-columns:1fr;gap:24px;padding:22px}}
+
+/* 13 — video coverflow rail */
+#videos .vids{position:relative;display:flex;gap:18px;overflow-x:auto;overflow-y:hidden;
+  scroll-snap-type:x mandatory;padding:26px 6px 30px;perspective:1400px;
+  scrollbar-width:thin;scrollbar-color:var(--gold-70) transparent;
+  -webkit-overflow-scrolling:touch}
+#videos .vids::-webkit-scrollbar{height:6px}
+#videos .vids::-webkit-scrollbar-thumb{background:var(--gold-70);border-radius:99px}
+#videos .vids .vid{flex:0 0 clamp(190px,22vw,240px);scroll-snap-align:center;
+  transform:perspective(1200px) rotateY(var(--crot,0deg)) scale(var(--csc,1));
+  transition:box-shadow .3s ease;transform-origin:50% 50%;will-change:transform}
+.rail-nav{display:flex;justify-content:flex-end;gap:8px;margin:-10px 0 8px}
+.rail-nav button{width:38px;height:38px;border-radius:50%;cursor:pointer;
+  border:1px solid var(--border);background:rgba(255,255,255,.04);color:var(--gold2);
+  font-size:18px;line-height:1;transition:.2s}
+.rail-nav button:hover{border-color:var(--gold);background:var(--gold-10)}
+
+/* 14 — page-to-page 3D transition (Chrome 126+, Safari 18+) */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:afmOut .30s cubic-bezier(.4,0,.2,1) both}
+::view-transition-new(root){animation:afmIn .45s cubic-bezier(.2,.7,.3,1) both}
+@keyframes afmOut{to{opacity:0;transform:perspective(1200px) rotateX(5deg) translateY(-14px) scale(.98)}}
+@keyframes afmIn{from{opacity:0;transform:perspective(1200px) rotateX(-5deg) translateY(20px) scale(.985)}}
+/* fallback for browsers without View Transitions (JS adds .afm-leave) */
+body{transition:opacity .2s ease,transform .2s ease}
+body.afm-leave{opacity:0;transform:perspective(1200px) rotateX(5deg) scale(.98)}
+
+@media (prefers-reduced-motion:reduce){
+  .ins__in{transition:none}
+  .ins.flip:hover .ins__in,.ins.flip.is-flipped .ins__in,.ins.flip:focus-within .ins__in{transform:none}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+  body{transition:none}
+  #videos .vids .vid{transform:none}
+}
+
+/* 15 — keep tilt working where the page's own :hover rule sets transform
+      (.ins:hover, .loan:hover, .svc:hover) — same specificity, later wins */
+.tilt-on.tilt-on{transform:perspective(900px)
+  rotateX(calc(var(--rx,0deg) + var(--rvx,0deg)))
+  rotateY(var(--ry,0deg))
+  translateY(var(--rvy,0px))
+  scale(var(--rvs,1))}
