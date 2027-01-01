@@ -1,0 +1,111 @@
+/* ============================================================
+   Armaan FinMitra — 3D depth layer  (afm-3d.css)
+   Pure CSS 3D + one tiny JS file. No libraries, no images,
+   no layout change: it only adds depth on top of the page's
+   own <style>. Load it after that <style> (just before </head>).
+   ============================================================ */
+
+:root{--px:0;--py:0;--sy:0}
+
+/* 1 — page fade keeps its fade but stops owning `transform`,
+       so tilt and parallax can use the transform property */
+@keyframes afmFade{from{opacity:0}to{opacity:1}}
+.fade{animation:afmFade .7s ease both}
+
+/* 2 — perspective on the card grids (shared vanishing point) */
+.ins-grid,.loans,.advice,.vids,.steps,.svcs,.stats,.cards,.faq__list,.rel{perspective:1200px}
+
+/* 3 — scroll reveal (JS adds .rv first, then .in) */
+.rv{opacity:0;transform:translateY(26px) rotateX(8deg) scale(.985);transform-origin:50% 100%;
+    transition:opacity .55s ease,transform .7s cubic-bezier(.2,.7,.3,1);
+    will-change:opacity,transform}
+.rv:not(.tilt-on).in{opacity:1;transform:none}
+
+/* 4 — pointer tilt cards (JS adds .tilt-on and the .glare span) */
+.tilt-on{position:relative;transform-origin:50% 50%;
+  transform:perspective(900px)
+            rotateX(calc(var(--rx,0deg) + var(--rvx,0deg)))
+            rotateY(var(--ry,0deg))
+            translateY(var(--rvy,0px))
+            scale(var(--rvs,1));
+  transition:transform .55s cubic-bezier(.2,.7,.3,1),opacity .55s ease,
+             box-shadow .3s ease,border-color .3s ease;
+  will-change:transform}
+.tilt-on.rv{opacity:0;--rvx:10deg;--rvy:28px;--rvs:.96}
+.tilt-on.rv.in{opacity:1;--rvx:0deg;--rvy:0px;--rvs:1}
+.tilt-on.is-tilting{transition:transform .09s linear,box-shadow .3s ease,border-color .3s ease}
+.tilt-on.is-tilting,.tilt-on:hover{
+  box-shadow:0 30px 60px -34px rgba(0,0,0,.95),
+             0 0 0 1px rgba(212,167,58,.28),
+             0 0 46px -24px rgba(212,167,58,.5)}
+.glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;opacity:0;
+  transition:opacity .35s ease;mix-blend-mode:screen;
+  background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),
+             rgba(242,214,143,.22),rgba(242,214,143,.06) 38%,transparent 66%)}
+.tilt-on.is-tilting .glare{opacity:1}
+
+/* 5 — hero: perspective floor + portrait parallax + orbit rings */
+.wrap.hero{perspective:1200px}
+.afm-floor{position:absolute;left:50%;bottom:-90px;width:1500px;height:460px;z-index:-1;
+  pointer-events:none;
+  transform:translateX(-50%) translateY(calc(var(--sy,0) * 46px)) rotateX(76deg);
+  transform-origin:50% 100%;
+  background-image:linear-gradient(rgba(212,167,58,.20) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(212,167,58,.20) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(closest-side,#000 12%,transparent 76%);
+  mask-image:radial-gradient(closest-side,#000 12%,transparent 76%);
+  opacity:.75}
+.portrait{transform:perspective(1000px)
+            rotateY(calc(var(--px) * 7deg))
+            rotateX(calc(var(--py) * -7deg));
+  transition:transform .5s cubic-bezier(.2,.7,.3,1);transform-style:preserve-3d}
+.hero .eyebrow{transform:translateX(calc(var(--px) * -8px))}
+.afm-orbit{position:absolute;inset:-30px;border-radius:50%;pointer-events:none;
+  transform-style:preserve-3d;animation:afmSpin 22s linear infinite}
+.afm-orbit i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(212,167,58,.30)}
+.afm-orbit i::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;
+  margin-left:-4px;border-radius:50%;background:var(--gold2);
+  box-shadow:0 0 16px 2px rgba(212,167,58,.85)}
+.afm-orbit i:nth-child(1){transform:rotateX(74deg)}
+.afm-orbit i:nth-child(2){transform:rotateX(74deg) rotateY(60deg);border-color:rgba(242,214,143,.22)}
+.afm-orbit i:nth-child(3){transform:rotateX(74deg) rotateY(120deg);border-color:rgba(242,214,143,.16)}
+@keyframes afmSpin{to{transform:rotateY(360deg)}}
+
+/* 6 — gold buttons: shine sweep */
+.btn--gold{position:relative;overflow:hidden}
+.btn--gold::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);
+  transform:skewX(-20deg);transition:left .65s ease;pointer-events:none}
+.btn--gold:hover::after{left:130%}
+
+/* 7 — sticky header lifts on scroll (JS adds .is-stuck) */
+header{transition:box-shadow .3s ease}
+header.is-stuck{box-shadow:0 22px 44px -32px #000,0 1px 0 rgba(212,167,58,.18)}
+
+/* 8 — section rule draws itself in */
+.sec-head{position:relative;border-bottom-color:transparent}
+.sec-head::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;
+  background:linear-gradient(90deg,var(--gold-70),transparent 70%);
+  transform:scaleX(0);transform-origin:0 50%;
+  transition:transform .9s cubic-bezier(.2,.7,.3,1)}
+.sec-head.in::after{transform:scaleX(1)}
+
+/* 9 — small screens: lighter, no hover glow */
+@media (max-width:880px){
+  .afm-floor{display:none}
+  .afm-orbit{inset:-18px;animation-duration:34s}
+  .tilt-on:hover{box-shadow:none}
+}
+
+/* 10 — respect reduced motion */
+@media (prefers-reduced-motion:reduce){
+  .fade{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  .tilt-on{transform:none;transition:none}
+  .tilt-on.rv{opacity:1}
+  .afm-orbit{animation:none}
+  .afm-floor{display:none}
+  .btn--gold::after{display:none}
+  .sec-head::after{transform:scaleX(1);transition:none}
+}
