@@ -1,0 +1,9 @@
+afm-site fix - 2027-01-01 (H-001 / P-001 + address spelling)
+
+Ki bodlaechhe (11 file):
+1. 10 page theke "IRDAI-licensed insurance agent/POSP" line ar khali "IRDAI Reg. No.: ______" placeholder muchhe gechhe; jaygay: "Armaan FinMitra is a loan facilitator for banks and NBFCs. Authorised insurers and loan partners are listed on request."
+2. index.html footer er "IRDAI registration: ask us..." line muchhe gechhe.
+3. disclosures.html e office address add: A/14, Laxmi Nagar, Lichu Bagan, South Dum Dum, Kolkata, West Bengal 700074; "Last updated" 1 January 2027.
+4. Address er spelling shob page e ek kora hoyeche: "Laxmi Nagar" (Lakshminagar theke), "South Dum Dum" (South Dumdum theke). Meta, JSON-LD, FAQ, footer - shob jaygay.
+
+Upload: github.com/armaanfinmitra/armaanfinmitra.github.io -> Add file -> Upload files -> ei 11 ta html file drag kore Commit.
