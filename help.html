@@ -288,7 +288,7 @@ border:1px solid var(--border2);border-radius:999px;padding:11px 14px}
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-8 8H5l-2 2V12a8 8 0 018-8h2a8 8 0 018 8z"/><path d="M9.5 10.5a2.5 2.5 0 115 0c0 1.5-2.5 1.8-2.5 3.5"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>
   Ask a question
 </button>
-<div class="fm-panel" id="fmPanel" role="dialog" aria-label="FinMitra question helper">
+<div class="fm-panel" id="fmPanel" role="dialog" aria-label="FinMitra question helper" data-clarity-mask="true">
   <div class="fm-head">
     <div>
       <b>FinMitra helper</b>
@@ -296,7 +296,7 @@ border:1px solid var(--border2);border-radius:999px;padding:11px 14px}
     </div>
     <button id="fmClose" aria-label="Close helper">&times;</button>
   </div>
-  <div class="fm-log" id="fmLog" aria-live="polite"></div>
+  <div class="fm-log" id="fmLog" aria-live="polite" data-clarity-mask="true"></div>
   <div class="fm-chips" id="fmChips"></div>
   <form class="fm-in" id="fmForm">
     <input id="fmInput" type="text" placeholder="Ask about any service, documents, fees..." autocomplete="off" aria-label="Your question">
